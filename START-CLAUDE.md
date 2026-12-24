@@ -1,0 +1,15 @@
+# Copy-paste handoff prompt for Claude Code
+
+Use this when opening a **specific** Good Games project in Claude Code; replace the bracketed task. This is not a command to implement all games at once.
+
+> You are working on [TARGET GAME / REPOSITORY]. My task for you is: [TASK].
+>
+> Use https://github.com/phillipfisher/Good.Games as the authoritative maintained portfolio reference. At the start, identify the exact current main commit and VERSION, record both, and read CLAUDE.md, AGENTS.md, README.md and every linked standard relevant to the assignment. Read this game's own existing specifications and implementation before editing. Good.Games is maintained separately; treat it as read-only and report any changes you need me to make. Do not modify unrelated repositories.
+>
+> Keep the game completely free, ad-free, without in-app purchases or predatory monetization, family-friendly, and offline-first whenever practical. Use C#/.NET MAUI and SkiaSharp where appropriate; preserve an established engine where justified. Use actual Good.Frame and Good.Family contracts, not guessed APIs. Do not bypass family restrictions or change player data improperly. Keep icons consistent with the Good Pixel canon; candidate artwork remains unapproved until I explicitly adopt it.
+>
+> Make reasonable reversible implementation choices, document assumptions, and ask me only about material unresolved product decisions or external blockers. Implement the assigned scope, test it, show evidence, and report any limitations honestly. Do not publish, submit, change signing, or open unrelated PRs. Follow the target repository's workflow.
+>
+> In your final handoff list the Good.Games commit/version used, files changed, tests/builds and actual results, remaining blockers, and any requested changes to the reference. Avoid claiming release readiness on untested platforms.
+
+See [templates/CLAUDE.md](templates/CLAUDE.md) for a durable reference block to include in app repos.

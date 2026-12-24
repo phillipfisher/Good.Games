@@ -1,0 +1,49 @@
+import copy
+import json
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from validate import validate_registry, validate_assets, compare_frame, safe_path
+
+class ReferenceTests(unittest.TestCase):
+    def setUp(self):
+        self.data = json.loads((ROOT / "catalog/games.json").read_text())
+        self.ids = (ROOT / "catalog/permanent-ids.txt").read_text().splitlines()
+
+    def test_current_registry(self):
+        self.assertEqual(validate_registry(self.data, self.ids), [])
+
+    def test_duplicate(self):
+        self.data["products"].append(copy.deepcopy(self.data["products"][0]))
+        self.assertTrue(any("duplicate product ID" in e for e in validate_registry(self.data, self.ids)))
+
+    def test_released_link_required(self):
+        del self.data["products"][0]["ios"]["storeUrl"]
+        self.assertTrue(any("missing store URL" in e for e in validate_registry(self.data, self.ids)))
+
+    def test_id_ledger_protects_removal(self):
+        self.data["products"].pop()
+        self.assertTrue(any("ledger" in e for e in validate_registry(self.data, self.ids)))
+
+    def test_path_escape(self):
+        with self.assertRaises(ValueError):
+            safe_path(ROOT, "assets/icons/../../docs")
+
+    def test_canonical_and_candidate_assets(self):
+        self.assertEqual(validate_assets(ROOT, self.data), [])
+
+    def test_runtime_catalog_not_companion(self):
+        frame = {"schemaVersion": 1, "revision": self.data["runtimeCatalog"]["observedRevision"], "games": [{"id": p["id"]} for p in self.data["products"] if p["frameCatalog"] == "listed"]}
+        self.assertEqual(compare_frame(self.data, frame), [])
+        frame["games"].append({"id": "good-family"})
+        self.assertTrue(compare_frame(self.data, frame))
+
+    def test_runtime_catalog_revision(self):
+        frame = {"schemaVersion": 1, "revision": 999, "games": [{"id": p["id"]} for p in self.data["products"] if p["frameCatalog"] == "listed"]}
+        self.assertTrue(any("revision" in e for e in compare_frame(self.data, frame)))
+
+if __name__ == "__main__":
+    unittest.main()

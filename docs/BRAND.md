@@ -40,3 +40,9 @@ The game repository remains the working source for Good Pixel. This repo contain
 ## Proposed family icon set
 
 Eight coordinated **candidate** icons for the other applications are available in [the family icon preview and source directories](../assets/icons/candidates/README.md). These are awaiting owner approval; they do not supersede the Good Pixel canon or authorize deploying changes to app repositories.
+
+## Supporting brand system
+
+[Color tokens](../assets/brand/tokens.json) reproduce the approved Good Pixel source gradients and mark suggested UI/application tokens as proposals. [Wordmark concept](../assets/brand/README.md) provides a candidate portfolio identity for future use. Use native/system sans-serif UI typography by default; make game-specific font choices legible, localizable and licensed. No shared custom font or sound library has been approved. Use actual game-specific screens and assets in promotional layouts; [editable layout template](../assets/templates/README.md) is proposed, not an approved store screenshot.
+
+Maintain short display names: Good Pixel, Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw, Good Family. The approved slogan is exactly **Good games. No ads. No strings attached.** Use in portfolio/About and marketing where helpful, never inside app icon art. Candidate artwork can be reviewed and bundled only with owner approval; provenance should state the source commit, file paths and actual platform export checks.

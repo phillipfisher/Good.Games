@@ -1,19 +1,21 @@
-# Good Games portfolio roadmap
+# Portfolio roadmap and evidence
 
-Good Pixel is released on iOS. The following apps have App Store Connect registrations preparing for submission, as evidenced in the owner's December 2026 account screenshot (not proof of public releases): Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw and Good Games Family Companion.
+Snapshot: 2026-12-24. This is a status inventory, **not a deadline or claim of production readiness**. All nine iOS titles were reported registered by the owner; only Good Pixel is publicly released. Good Family has an accepted TestFlight upload per its status doc. Google Play public availability and current registration are unverified here.
 
-| Product | Core concept | iOS state (December 24, 2026) |
+| Product | Observed development | Next logical gate |
 |---|---|---|
-| Good Pixel | Color by number | Released / Ready for Distribution |
-| Good Gulp | Hole and object collection | Registered, not yet submitted |
-| Good Sort | Sorting puzzles | Registered, not yet submitted |
-| Good Match | Matching puzzles | Registered, not yet submitted |
-| Good Stack | Stacking puzzles | Registered, not yet submitted |
-| Good Merge | Merging puzzles | Registered, not yet submitted |
-| Good Puzzles | Magic squares, jigsaw puzzles (expandable) | Registered, not yet submitted |
-| Good Draw | Drawing activities | Registered, not yet submitted |
-| Good Family | Companion for family functionality | Registered, not yet submitted |
+| Good Pixel | Released iOS; existing implementation and content pipeline | Protect existing users/saves; verify family migration before wider integration |
+| Good Gulp | Playable Godot .NET PoC; Windows/Linux/Android emulator evidence | Physical mobile test; owner decision on production scope and family integration |
+| Good Sort | Repository scaffold only | Owner-approved gameplay brief, playable slice |
+| Good Match | Repository scaffold only | Owner-approved gameplay brief, playable slice |
+| Good Stack | Repository scaffold only | Owner-approved gameplay brief, playable slice |
+| Good Merge | Design/format specs and fixtures; pre-engine | Implement the approved contract and first real zone |
+| Good Puzzles | Repository scaffold; magic squares and jigsaw initial scope | Define puzzle rules/UX and implement both modes |
+| Good Draw | Repository scaffold; drawing concept | Define tool scope and owner-authorized runtime catalog entry |
+| Good Family | Shared preview implementation; TestFlight uploaded | Physical device, signing, accessibility and cross-app validation |
 
-Android and other platform registration/release statuses have not been verified here.
+Supporting framework: [Good.Frame status](https://github.com/phillipfisher/Good.Frame/blob/main/docs/STATUS.md) reports preview 0.1.0-preview.1, sample hosts tested, production validation open. [Good Family status](https://github.com/phillipfisher/Good.Family/blob/main/docs/STATUS.md) reports preview and TestFlight plus specific limitations.
 
-Brand identity work should follow `docs/BRAND.md`; cross-game framework features should be coordinated with Good.Frame.
+Evidence: actual repository root inventory, [GoodPixel listing](https://github.com/phillipfisher/GoodPixel/blob/main/appstore/listing.json), [Gulp README](https://github.com/phillipfisher/Good.Gulp/blob/main/README.md), [Merge README](https://github.com/phillipfisher/Good.Merge/blob/main/README.md), and owner-confirmed store registration. See [registry](../catalog/games.json) for titles and known metadata. Store registration can change; verify before release actions.
+
+Prioritize stable shared foundation and one game at a time. No promised sequence beyond the portfolio concepts; the owner chooses the next assignment. Unapproved icon candidates and game brief suggestions are not release approvals.

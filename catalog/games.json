@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
+  "revision": 1,
   "brand": "Good Games",
   "slogan": "Good games. No ads. No strings attached.",
+  "updated": "2026-12-24",
+  "runtimeCatalog": {
+    "repository": "https://github.com/phillipfisher/Good.Frame",
+    "path": "catalog/games.json",
+    "ownership": "Good.Frame",
+    "observedRevision": 1
+  },
   "products": [
     {
       "id": "good-pixel",
@@ -11,7 +19,20 @@
       "repository": "https://github.com/phillipfisher/GoodPixel",
       "ios": {
         "storeTitle": "Good Pixel: Color by Number",
-        "status": "released"
+        "status": "released",
+        "bundleId": "com.phillipfisher.goodpixel",
+        "appId": "6849277743",
+        "storeUrl": "https://apps.apple.com/us/app/id6849277743",
+        "evidence": "GoodPixel/appstore/listing.json and owner-confirmed release"
+      },
+      "developmentStage": "released",
+      "frameCatalog": "listed",
+      "icon": {
+        "status": "canonical",
+        "directory": "assets/icons/good-pixel"
+      },
+      "android": {
+        "status": "unverified"
       }
     },
     {
@@ -21,7 +42,18 @@
       "description": "Hole and object collection",
       "ios": {
         "storeTitle": "Good Gulp",
-        "status": "registered"
+        "status": "registered",
+        "evidence": "Owner App Store Connect registration; current live listing not verified"
+      },
+      "repository": "https://github.com/phillipfisher/Good.Gulp",
+      "developmentStage": "proof-of-concept",
+      "frameCatalog": "listed",
+      "icon": {
+        "status": "candidate",
+        "directory": "assets/icons/candidates/good-gulp"
+      },
+      "android": {
+        "status": "unverified"
       }
     },
     {
@@ -31,7 +63,18 @@
       "description": "Sorting puzzles",
       "ios": {
         "storeTitle": "Good Sort: Ad-Free Puzzles",
-        "status": "registered"
+        "status": "registered",
+        "evidence": "Owner App Store Connect registration; current live listing not verified"
+      },
+      "repository": "https://github.com/phillipfisher/Good.Sort",
+      "developmentStage": "scaffold",
+      "frameCatalog": "listed",
+      "icon": {
+        "status": "candidate",
+        "directory": "assets/icons/candidates/good-sort"
+      },
+      "android": {
+        "status": "unverified"
       }
     },
     {
@@ -41,7 +84,18 @@
       "description": "Matching puzzles",
       "ios": {
         "storeTitle": "Good Match: Ad-Free Puzzles",
-        "status": "registered"
+        "status": "registered",
+        "evidence": "Owner App Store Connect registration; current live listing not verified"
+      },
+      "repository": "https://github.com/phillipfisher/Good.Match",
+      "developmentStage": "scaffold",
+      "frameCatalog": "listed",
+      "icon": {
+        "status": "candidate",
+        "directory": "assets/icons/candidates/good-match"
+      },
+      "android": {
+        "status": "unverified"
       }
     },
     {
@@ -51,7 +105,18 @@
       "description": "Stacking puzzles",
       "ios": {
         "storeTitle": "Good Stack: Ad-Free Puzzles",
-        "status": "registered"
+        "status": "registered",
+        "evidence": "Owner App Store Connect registration; current live listing not verified"
+      },
+      "repository": "https://github.com/phillipfisher/Good.Stack",
+      "developmentStage": "scaffold",
+      "frameCatalog": "listed",
+      "icon": {
+        "status": "candidate",
+        "directory": "assets/icons/candidates/good-stack"
+      },
+      "android": {
+        "status": "unverified"
       }
     },
     {
@@ -61,7 +126,18 @@
       "description": "Merging puzzles",
       "ios": {
         "storeTitle": "Good Merge",
-        "status": "registered"
+        "status": "registered",
+        "evidence": "Owner App Store Connect registration; current live listing not verified"
+      },
+      "repository": "https://github.com/phillipfisher/Good.Merge",
+      "developmentStage": "design",
+      "frameCatalog": "listed",
+      "icon": {
+        "status": "candidate",
+        "directory": "assets/icons/candidates/good-merge"
+      },
+      "android": {
+        "status": "unverified"
       }
     },
     {
@@ -71,7 +147,18 @@
       "description": "Magic squares and jigsaw puzzles initially",
       "ios": {
         "storeTitle": "Good Puzzles",
-        "status": "registered"
+        "status": "registered",
+        "evidence": "Owner App Store Connect registration; current live listing not verified"
+      },
+      "repository": "https://github.com/phillipfisher/Good.Puzzles",
+      "developmentStage": "scaffold",
+      "frameCatalog": "listed",
+      "icon": {
+        "status": "candidate",
+        "directory": "assets/icons/candidates/good-puzzles"
+      },
+      "android": {
+        "status": "unverified"
       }
     },
     {
@@ -81,7 +168,18 @@
       "description": "Drawing and creative activities",
       "ios": {
         "storeTitle": "Good Draw: Ad-Free Drawing",
-        "status": "registered"
+        "status": "registered",
+        "evidence": "Owner App Store Connect registration; current live listing not verified"
+      },
+      "repository": "https://github.com/phillipfisher/Good.Draw",
+      "developmentStage": "scaffold",
+      "frameCatalog": "pending",
+      "icon": {
+        "status": "candidate",
+        "directory": "assets/icons/candidates/good-draw"
+      },
+      "android": {
+        "status": "unverified"
       }
     },
     {
@@ -91,7 +189,20 @@
       "description": "Family management companion",
       "ios": {
         "storeTitle": "Good Games Family Companion",
-        "status": "registered"
+        "status": "registered",
+        "bundleId": "com.phillipfisher.goodfamily",
+        "testFlight": "uploaded",
+        "evidence": "Good.Family App project and docs/STATUS.md; owner registration"
+      },
+      "repository": "https://github.com/phillipfisher/Good.Family",
+      "developmentStage": "preview",
+      "frameCatalog": "not-applicable",
+      "icon": {
+        "status": "candidate",
+        "directory": "assets/icons/candidates/good-family"
+      },
+      "android": {
+        "status": "unverified"
       }
     }
   ]

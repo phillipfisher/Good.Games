@@ -2,33 +2,46 @@
 
 **Good games. No ads. No strings attached.**
 
-Good Games is a portfolio of completely free, ad-free, family-friendly casual games.
+A portfolio of completely free, ad-free, family-friendly casual games, built for enjoyment rather than monetization. Offline gameplay wherever possible. Cross-platform support wherever practical.
 
-## Non-negotiable principles
-- No advertisements, including rewarded ads.
-- No in-app purchases, subscriptions, paid currencies, or predatory monetization.
-- Family-friendly for all ages.
-- Offline gameplay wherever possible.
-- Cross-platform support wherever practical.
+## For Claude Code and other coding agents
+
+Read [CLAUDE.md](CLAUDE.md) first. Use [START-CLAUDE.md](START-CLAUDE.md) to begin work in an individual game repository. **Good.Games is a maintained reference dependency, not an application to build or an instruction to rewrite every game.** Phillip typically asks ChatGPT to maintain this repository; Claude consumes a pinned revision and reports gaps to the owner.
 
 ## Portfolio
 
-| Product | Purpose |
-|---|---|
-| [Good Pixel](https://github.com/phillipfisher/GoodPixel) | Color by number (released on iOS) |
-| Good Gulp | Hole and object collection |
-| Good Sort | Sorting puzzles |
-| Good Match | Matching puzzles |
-| Good Stack | Stacking puzzles |
-| Good Merge | Merging puzzles |
-| Good Puzzles | Magic squares and jigsaw puzzles initially; expandable collection |
-| Good Draw | Drawing and creative activities |
-| Good Family | Family profiles and management companion |
+| Product | Role | Repository |
+|---|---|---|
+| Good Pixel | Color by number | [GoodPixel](https://github.com/phillipfisher/GoodPixel) |
+| Good Gulp | Hole and object collection | [Good.Gulp](https://github.com/phillipfisher/Good.Gulp) |
+| Good Sort | Sorting puzzles | [Good.Sort](https://github.com/phillipfisher/Good.Sort) |
+| Good Match | Matching puzzles | [Good.Match](https://github.com/phillipfisher/Good.Match) |
+| Good Stack | Stacking puzzles | [Good.Stack](https://github.com/phillipfisher/Good.Stack) |
+| Good Merge | Merging puzzles | [Good.Merge](https://github.com/phillipfisher/Good.Merge) |
+| Good Puzzles | Magic squares and jigsaw puzzles initially | [Good.Puzzles](https://github.com/phillipfisher/Good.Puzzles) |
+| Good Draw | Drawing and creative activities | [Good.Draw](https://github.com/phillipfisher/Good.Draw) |
+| Good Family | Family management companion | [Good.Family](https://github.com/phillipfisher/Good.Family) |
 
-The portfolio list describes product concepts, not claims of platform availability. Good Frame supplies reusable cross-app components; individual apps retain their own codebases.
+See [roadmap and evidence](docs/ROADMAP.md) and the [portfolio registry](catalog/games.json). Registration does not mean release.
 
-## Brand standards
+## Reference library
 
-The **current production Good Pixel icon is the canonical visual reference** for the Good Games family until expressly superseded. See [brand standards](docs/BRAND.md) and the original SVG files in [assets/icons/good-pixel](assets/icons/good-pixel).
+- [Product charter](docs/PRODUCT-CHARTER.md) — non-negotiable rules and design philosophy.
+- [Brand standards](docs/BRAND.md) · [icon family](assets/icons/candidates/README.md) · [brand tokens](assets/brand/tokens.json) — Good Pixel is the approved icon canon; other icon and wordmark artwork are proposed.
+- [UI standards](docs/UI-STANDARDS.md) · [accessibility](docs/ACCESSIBILITY.md) · [audio and haptics](docs/FEEDBACK.md).
+- [Development](docs/DEVELOPMENT.md) · [family integration](docs/FAMILY-INTEGRATION.md) · [catalog ownership](docs/CATALOG.md).
+- [Game briefs](docs/GAME-BRIEFS.md) — links to actual game specs and clearly provisional starting points for undefined games.
+- [Content and asset standards](docs/CONTENT-STANDARDS.md) · [privacy and offline behavior](docs/PRIVACY.md).
+- [Publishing](docs/PUBLISHING.md) · [release checklist](docs/RELEASE-CHECKLIST.md).
+- [Change management](docs/CHANGE-MANAGEMENT.md) · [changelog](CHANGELOG.md) · [templates](templates/README.md).
 
-Read [AGENTS.md](AGENTS.md) for AI-assisted work across the family.
+## Validate
+
+```sh
+python3 tools/validate.py
+python3 -m unittest discover -s tests -v
+```
+
+The validator checks registry consistency, local assets and source integrity with no network dependency. Good.Frame remains authoritative for the runtime game catalog; Good.Family remains authoritative for family behavior. No app code or personal information belongs here.
+
+Reference version: see [VERSION](VERSION). License: see [LICENSE](LICENSE).

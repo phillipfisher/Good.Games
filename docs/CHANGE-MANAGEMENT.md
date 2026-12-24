@@ -1,0 +1,25 @@
+# Maintaining and consuming Good.Games
+
+**Owner:** Phillip Fisher. Phillip normally directs ChatGPT to maintain Good.Games. Claude Code and other app developers consume this repo as a reference, read-only unless specifically assigned to maintain it.
+
+## Consumer workflow
+Inspect main once at the start of a task. Record immutable commit SHA and VERSION in the task/report; use that snapshot for the task. Refresh intentionally on a new assignment, read CHANGELOG and relevant diffs. Offline use the last pinned copy, noting its age. Don't silently incorporate newer standards during an ongoing task. Avoid runtime dependencies on this repo or vendoring a stale copy of the whole repository; a local reference checkout or GitHub browser at pinned commit is fine.
+
+When consuming a shared asset in an app, record the source path, SHA and approval status; bundle the asset in the build, not a runtime URL. Follow the owning repo's package and version contracts. Existing releases are not automatically modified by reference changes.
+
+## Maintainer workflow
+1. Read existing docs, inspect affected contracts and real repo state; identify owner authorization. Product/brand policy changes, identity changes and release actions require explicit approval.
+2. Keep changes scoped, check links and validation, document uncertainty, approval and decisions. Do not treat a proposed brief or icon as approved.
+3. Bump VERSION using semantic-style reference versioning: patch = corrections, minor = additive guidance/assets, major = incompatible normative change. Bump catalog revision only for intentional registry change. Record details in CHANGELOG. Avoid accidental policy drift.
+4. Run validator and tests. If relevant inspect actual assets and check upstream compatibility; verify direct main commit after push.
+5. Commit directly to main, no PR unless requested. Do not publish tags/releases or edit other repos automatically. Share commit SHA and any follow-up needed.
+
+Repository precedence: latest explicit owner direction > portfolio invariants for shared policy > owning repo's actual feature/contracts > provisional suggestions. When unclear stop material irreversible changes and report a focused question; proceed on reversible decisions that don't undermine known requirements.
+
+## Adoption decisions outstanding
+- Eight new icon designs and proposed wordmark/marketing styling await explicit owner adoption. Good Pixel remains canon. No app replacement.
+- Good Draw runtime catalog addition in Good.Frame requires separate authorization.
+- Approval of detailed specifications for Sort, Match, Stack and Draw, and exact puzzle-mode design within confirmed Good Puzzles scope.
+- Production validation of shared Family/Frame and cross-engine integration in Gulp remains open.
+
+These are not missing reference documentation; they are intentional product decisions or external validations. Consumers shouldn't guess them into existence.
