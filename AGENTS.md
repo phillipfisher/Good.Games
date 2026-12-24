@@ -8,7 +8,7 @@ This repository is the portfolio-wide **source of truth** for brand, product pri
 3. Prefer cross-platform solutions where practical; no blanket requirement that every platform ship simultaneously.
 4. Follow [docs/BRAND.md](docs/BRAND.md). The currently shipped Good Pixel app icon (exact source assets in `assets/icons/good-pixel/`) is the canonical reference for new portfolio icons. Do not replace or reinterpret these files without explicit approval.
 5. New apps should be recognizable as Good Games siblings but individually distinct at small icon sizes. Do not paste the Good Pixel foreground artwork into other apps.
-6. Propose brand changes via reviewable pull requests with previews and rationale; never silently change the canon.
+6. Commit changes directly to `main` in Good.Games. Do not create pull requests unless the owner explicitly requests one. Provide previews and rationale for proposed brand changes and obtain explicit approval before changing the canon. This workflow does not override the separate repository-specific workflows of other Good Games projects.
 7. Keep this repository's standards and registry separate from app implementation and Good.Frame reusable code.
 8. Document verified facts distinctly from plans. Do not claim App Store or Google Play availability without verification.
 
