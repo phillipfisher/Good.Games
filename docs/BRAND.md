@@ -36,3 +36,7 @@ Canonical originals from `phillipfisher/GoodPixel` at `main`, files:
 - `src/GoodPixel.App/Resources/AppIcon/appiconfg.svg`
 
 The game repository remains the working source for Good Pixel. This repo contains a **versioned brand reference copy**, not a replacement for that app's icon pipeline.
+
+## Proposed family icon set
+
+Eight coordinated **candidate** icons for the other applications are available in [the family icon preview and source directories](../assets/icons/candidates/README.md). These are awaiting owner approval; they do not supersede the Good Pixel canon or authorize deploying changes to app repositories.
