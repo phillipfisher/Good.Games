@@ -1,0 +1,38 @@
+# Good Games brand standards
+
+**Slogan:** Good games. No ads. No strings attached.
+
+## Canonical app icon — Good Pixel
+
+The currently shipped Good Pixel icon is the **canonical starting point** for the family icon system, as approved on December 24, 2026. Preserve its actual original artwork; don't replace it with a generated approximation.
+
+The production MAUI source is split into two SVG layers copied byte-for-byte from [GoodPixel](https://github.com/phillipfisher/GoodPixel/tree/main/src/GoodPixel.App/Resources/AppIcon):
+
+- [`assets/icons/good-pixel/appicon.svg`](../assets/icons/good-pixel/appicon.svg): 1024×1024 navy-blue radial background with lower-right purple glow and upper-left blue glow.
+- [`assets/icons/good-pixel/appiconfg.svg`](../assets/icons/good-pixel/appiconfg.svg): 885×885 multicolored, gradient-filled rounded pixel blocks on transparent background.
+
+**Important:** These are the two original source layers, not a combined flattened PNG. The app's MAUI build composites them. Preserve the original viewboxes and layouts; verify a compiled output before asserting pixel-perfect identity to a store icon.
+
+### Cross-app visual principles
+
+1. **Family resemblance:** Maintain the dark navy-to-purple background treatment, bright playful multi-color focal artwork, clean geometric styling, and generous breathing room.
+2. **Distinct silhouettes:** Each game must have a clear theme-specific foreground recognizable at small sizes; Good Pixel keeps its pixel mosaic, Good Gulp gets a hole/objects motif, Good Sort sorting items, Good Match paired items, Good Stack stacked objects, Good Merge merging forms, Good Puzzles interlocking pieces, Good Draw art/drawing imagery, and Good Family a family/profile motif.
+3. **Don't over-standardize:** Individual apps may vary in arrangement and accent hues. Do not reuse the same foreground symbol across titles.
+4. **Avoid clutter:** No words, badges, slogans, borders, tiny details, or advertising claims inside the actual app icon.
+5. **Deliverables:** Each proposed icon must include editable source artwork and generated platform-ready assets. Include 1024×1024 previews, small-size previews, and a side-by-side family comparison for review.
+6. **Approval:** The current Good Pixel icon remains canonical until an explicitly approved change updates this document and the canonical assets together.
+
+### Current approved and proposed boundaries
+
+Approved: exact Good Pixel production artwork as baseline; the free/ad-free family brand; shared visual language described above.
+
+Not yet approved: any new icon artwork for other apps, palette tokens beyond the current Good Pixel source, or a universal UI component library aesthetic. Concept illustrations in conversation are references only, not production assets.
+
+## Source provenance
+
+Canonical originals from `phillipfisher/GoodPixel` at `main`, files:
+
+- `src/GoodPixel.App/Resources/AppIcon/appicon.svg`
+- `src/GoodPixel.App/Resources/AppIcon/appiconfg.svg`
+
+The game repository remains the working source for Good Pixel. This repo contains a **versioned brand reference copy**, not a replacement for that app's icon pipeline.
