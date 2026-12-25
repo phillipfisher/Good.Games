@@ -1,3 +1,12 @@
-# Proposed marketing template
+# Approved marketing screenshot layout
 
-[Editable portrait screenshot layout](store-screenshot-candidate.svg) illustrates restrained icon-inspired colors, one real benefit headline and a large actual gameplay capture. It is a **placeholder design**, not an app screenshot or verified store size. Reflow for target platform/device dimensions, remove placeholders, use the actual captured game and owner-approved styling. Do not stretch/distort screenshots, fake UI or cover essential controls. Verify requirements at release time. Individual games own production promotional assets.
+**OWNER-APPROVED — December 24, 2026.** Phillip Fisher approved this shared style for Good Games app store screenshots. No repeat design approval is required to use the layout as specified here.
+
+[Editable portrait screenshot layout](store-screenshot-candidate.svg) is the canonical approved template. The legacy filename is retained for compatibility; the word "candidate" is not the approval status.
+
+- Signature navy-to-purple gradient background.
+- Game name and a short, truthful, game-specific feature or benefit headline.
+- Large, genuine capture of the current game's actual UI and content.
+- Exact portfolio slogan at the bottom: **Good games. No ads. No strings attached.**
+
+Individual games retain their own personality and own their production promotional assets. The SVG is an editable **layout template**, not a real app screenshot, verified store size, or permission to publish. Reflow for target platform and device dimensions; remove placeholders; use actual app captures; never stretch or distort screenshots, fake UI, or cover essential controls. Verify platform requirements, readability, current build, and actual exports at release time. General UI color and typography tokens remain proposals.

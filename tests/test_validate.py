@@ -51,6 +51,16 @@ class ReferenceTests(unittest.TestCase):
             self.assertTrue(list(art.iter(ns + 'path')), filename)
             self.assertTrue(list(ET.parse(folder / 'source' / filename).getroot().iter(ns + 'text')), filename)
 
+    def test_approved_store_screenshot_layout(self):
+        from xml.etree import ElementTree as ET
+        tokens = json.loads((ROOT / 'assets/brand/tokens.json').read_text())
+        screenshot = tokens['storeScreenshot']
+        self.assertEqual(screenshot['status'], 'approved')
+        root = ET.parse(ROOT / screenshot['template']).getroot()
+        self.assertEqual(root.tag, '{http://www.w3.org/2000/svg}svg')
+        self.assertIn('INSERT REAL APP CAPTURE', ''.join(root.itertext()))
+        self.assertIn('Good games. No ads. No strings attached.', ''.join(root.itertext()))
+
     def test_canonical_and_approved_assets(self):
         self.assertEqual(validate_assets(ROOT, self.data), [])
 

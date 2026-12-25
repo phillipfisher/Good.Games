@@ -11,7 +11,7 @@ Status: Draft (not submitted). Locale: [locale]. Platform: [store]. Registration
 - Support URL: [verified]
 - Privacy policy URL: [verified]
 - Age/content rating: [complete current platform questionnaires]
-- Screenshots/video: [current real app build, verified device sizes and orientation]
+- Screenshots/video: [approved Good.Games screenshot layout, current real app build, verified device sizes and orientation]
 - Icon: [approved asset and generated platform validation]
 - Reviewer notes: [actual launch flow, features and any required access; no secrets in public repo]
 

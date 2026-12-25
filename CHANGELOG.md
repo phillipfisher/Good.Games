@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.3.0 — 2026-12-24
+
+Phillip Fisher approved the shared portrait store screenshot style: navy-to-purple background, short authentic feature headline, large genuine capture, and portfolio slogan at the bottom. Recorded canonical design scope and agent adoption rules. Existing candidate-named template path is retained for compatibility and is now approved as a layout only, not a real screenshot. General-purpose UI palette and typography remain proposed. No app assets, registry, or release operations changed.
+
 ## 1.2.0 — 2026-12-24
 
 Phillip Fisher selected the clean typography-first portfolio wordmark (D) and the compact uppercase GG companion mark (option 2). Added approved outlined SVG artwork with editable sources and appropriate light/dark and short variants; recorded the approval and scoped usage across agent instructions and brand tokens. The previous four-tile concept is archived as unselected. No app icon, registry revision, runtime contract, or app repository changed. Marketing screenshot layout and general UI styling remain proposed.
