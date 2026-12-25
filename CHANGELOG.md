@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.7.1 — 2026-12-24
+
+Phillip Fisher approved refreshing Good Family's offline catalog. Verified the repository's sync script and --check against Good.Frame revision 2 including planned Good Draw; Good.Family and Good.Frame source versions now reserve 0.1.0-preview.2 with exact dependency/source pins. Existing package versions remain immutable. No package or app release initiated; .NET/device verification remains pending. Updated reference evidence without changing portfolio registry revision 3.
+
 ## 1.7.0 — 2026-12-24
 
 Phillip Fisher authorized adding Good Draw to the Good.Frame runtime catalog. Verified revision 2 and permanent ID `good-draw` (planned) upstream; portfolio registry revision 3 now marks it listed. Good Family can consume the new catalog on successful refresh; its bundled snapshot and device verification remain separate. Restored untouched reference files that were unintentionally omitted by earlier tree updates, preserving all prior approvals, canonical icon bytes and workflow files. No game implementation, package or store release changes.

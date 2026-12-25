@@ -14,7 +14,7 @@ Snapshot: 2026-12-24. This is a status inventory, **not a deadline or claim of p
 | Good Draw | Repository scaffold; drawing concept | Define/consume the game-specific tool scope and validate family integration; runtime catalog entry approved/listed |
 | Good Family | Shared preview implementation; TestFlight uploaded | Physical device, signing, accessibility and cross-app validation |
 
-Supporting framework: [Good.Frame status](https://github.com/phillipfisher/Good.Frame/blob/main/docs/STATUS.md) reports preview 0.1.0-preview.1, sample hosts tested, production validation open. [Good Family status](https://github.com/phillipfisher/Good.Family/blob/main/docs/STATUS.md) reports preview and TestFlight plus specific limitations.
+Supporting framework: [Good.Frame status](https://github.com/phillipfisher/Good.Frame/blob/main/docs/STATUS.md) reports source preview 0.1.0-preview.2, with earlier sample-host evidence and new package/build validation pending, production validation open. [Good Family status](https://github.com/phillipfisher/Good.Family/blob/main/docs/STATUS.md) reports preview and TestFlight plus specific limitations.
 
 Evidence: actual repository root inventory, [GoodPixel listing](https://github.com/phillipfisher/GoodPixel/blob/main/appstore/listing.json), [Gulp README](https://github.com/phillipfisher/Good.Gulp/blob/main/README.md), [Merge README](https://github.com/phillipfisher/Good.Merge/blob/main/README.md), and owner-confirmed store registration. See [registry](../catalog/games.json) for titles and known metadata. Store registration can change; verify before release actions.
 

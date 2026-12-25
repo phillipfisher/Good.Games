@@ -16,7 +16,7 @@ Read:
 
 ## Integration and platform gates
 
-For MAUI, start from Good.Frame samples and actual `IGoodGame`/`UseGoodFrame` API; consume compatible packages and use the shell as intended. Read current source and package metadata before choosing versions. As of 2026-12-24 both shared repos are 0.1.0-preview.1 and packages are not publicly published. Build/package or obtain approved CI artifacts per quickstart.
+For MAUI, start from Good.Frame samples and actual `IGoodGame`/`UseGoodFrame` API; consume compatible packages and use the shell as intended. Read current source and package metadata before choosing versions. As of 2026-12-24 both shared repos have source version 0.1.0-preview.2 (offline catalog revision 2; Good.Frame pins the exact Good.Family version and source commit). Packages are not publicly published; the new source versions require CI/build validation. Existing games may still use preview.1 packages; do not silently replace their dependency versions. Build/package or obtain approved CI artifacts per quickstart.
 
 - iOS: shared App Group `group.com.phillipfisher.goodgames`; confirm entitlements, actual team, provisioning and physical devices.
 - Android: same signing key required for Family and participating games; verify Play App Signing choices before first upload. Family absent is a documented standalone mode, not a generic error fallback.
