@@ -14,4 +14,4 @@ The GG mark is not a replacement for the nine individual app icons. Preserve the
 
 Production SVGs have outlined text, so consumers do not need the font installed. Editable masters are available in [source/](source/), using DejaVu Sans (bold for wordmark/monogram, regular for slogan); no font files are distributed. The previous [four-tile candidate](wordmark-candidate.svg) is archived as an unselected concept and must not be shipped as the portfolio logo.
 
-[Brand standards](../../docs/BRAND.md) · [Color tokens](tokens.json) · [Approved app icons](../icons/candidates/README.md). The [store screenshot layout](../templates/README.md) is approved; the shared UI palette is approved; shared typography and component aesthetic remain proposed.
+[Brand standards](../../docs/BRAND.md) · [Color tokens](tokens.json) · [Approved app icons](../icons/candidates/README.md). The [store screenshot layout](../templates/README.md) is approved; the shared UI palette is approved; native system typography is approved for common interfaces; shared component aesthetic remains proposed.

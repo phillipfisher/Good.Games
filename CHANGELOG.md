@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.5.0 — 2026-12-24
+
+Phillip Fisher approved native platform/system typography for common interfaces, with bold headings, semibold section titles/button labels, regular body text, system text scaling and flexible readable, licensed gameplay fonts. Recorded approval and canonical typography policy for consuming agents. Exact adaptive sizes and platform weight mappings remain implementation choices. Shared component aesthetic remains proposed. No app, runtime registry or release changes.
+
 ## 1.4.0 — 2026-12-24
 
 Phillip Fisher approved the six-color shared application palette (primary navy, purple accent, light surface, success, caution and error) for menus, settings and navigation, with accessible light/dark modes and flexible gameplay colors. Added canonical token roles and adoption guidance; derived contrast-safe variants are implementation choices, not individually approved colors. Shared typography and component aesthetic remain proposed. No app, runtime registry or release changes.

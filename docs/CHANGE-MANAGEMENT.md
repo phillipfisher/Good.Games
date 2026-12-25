@@ -17,7 +17,7 @@ When consuming a shared asset in an app, record the source path, SHA and approva
 Repository precedence: latest explicit owner direction > portfolio invariants for shared policy > owning repo's actual feature/contracts > provisional suggestions. When unclear stop material irreversible changes and report a focused question; proceed on reversible decisions that don't undermine known requirements.
 
 ## Adoption decisions outstanding
-- The shared UI palette is approved for shared menus, navigation and settings, allowing flexible gameplay styling. Shared typography and component aesthetic remain pending. The shared store screenshot style is approved; production screenshots and release validation remain separate. All nine app icons are approved; Good Pixel remains icon canon. The portfolio wordmark and compact GG companion mark are approved. Platform builds and publishing are separate.
+- The shared UI palette is approved for shared menus, navigation and settings, allowing flexible gameplay styling. Native system typography is approved for common interfaces, with flexible gameplay lettering. Shared component aesthetic remains pending. The shared store screenshot style is approved; production screenshots and release validation remain separate. All nine app icons are approved; Good Pixel remains icon canon. The portfolio wordmark and compact GG companion mark are approved. Platform builds and publishing are separate.
 - Good Draw runtime catalog addition in Good.Frame requires separate authorization.
 - Approval of detailed specifications for Sort, Match, Stack and Draw, and exact puzzle-mode design within confirmed Good Puzzles scope.
 - Production validation of shared Family/Frame and cross-engine integration in Gulp remains open.

@@ -68,6 +68,14 @@ class ReferenceTests(unittest.TestCase):
         self.assertEqual(ui['baseColors'], {'primaryNavy': '#101344', 'purpleAccent': '#9565F5', 'lightSurface': '#F6F7FB', 'success': '#32CE87', 'caution': '#FFAE35', 'error': '#FF5778'})
         self.assertTrue(ui['lightAndDarkModes'])
 
+    def test_approved_shared_typography(self):
+        tokens = json.loads((ROOT / 'assets/brand/tokens.json').read_text())
+        typography = tokens['sharedTypography']
+        self.assertEqual(typography['status'], 'approved')
+        self.assertEqual(typography['family'], 'native platform/system sans-serif')
+        self.assertEqual(typography['weights'], {'heading': 'bold', 'sectionTitle': 'semibold', 'body': 'regular', 'buttonLabel': 'semibold'})
+        self.assertTrue(typography['respectSystemTextScaling'])
+
     def test_canonical_and_approved_assets(self):
         self.assertEqual(validate_assets(ROOT, self.data), [])
 

@@ -32,7 +32,9 @@ Also approved on December 24, 2026: the shared store screenshot style with a sig
 
 Also approved on December 24, 2026: the shared application palette for common menus, navigation and settings, with flexible game-specific gameplay colors. See [the approved UI palette](#approved-shared-ui-palette).
 
-Not yet approved: universal UI typography or component library aesthetic. Concept illustrations in conversation are references only, not production assets.
+Also approved on December 24, 2026: native system typography for shared application interfaces, with flexible game-specific lettering. See [approved typography](#approved-typography).
+
+Not yet approved: a universal component library aesthetic. Concept illustrations in conversation are references only, not production assets.
 
 ## Source provenance
 
@@ -62,8 +64,14 @@ Phillip Fisher approved these six base colors for shared menus, settings and nav
 
 Support light and dark modes and use accessible contrast. These are brand/semantic base colors, not guaranteed accessible foreground/background combinations. Select or derive contrast-safe text, surface, disabled, focus and dark-mode variants as needed; document them as implementation choices, not additional owner-approved hex codes. Pair semantic colors with meaningful labels, icons or other non-color cues. Do not force the palette onto puzzles, artwork, drawing colors or game boards. Do not impose the icon gradient on gameplay. Follow the actual shared shell contract and [UI standards](UI-STANDARDS.md); adoption in existing apps is a separate implementation task.
 
+## Approved typography
+
+Phillip Fisher approved native platform/system sans-serif fonts for common menus, settings, navigation, dialogs and controls, with game-specific fonts allowed in gameplay when appropriate. Use the platform's normal font family and text-scaling behavior. Prefer bold headings, semibold section titles and button labels, and regular body text; preserve native semantics and readable hierarchy. Use platform-native equivalent weights if an exact weight is unavailable.
+
+Game-specific typography may be playful but must be legible, localizable, licensed, and accessible. Do not bundle a shared custom UI font by default. Logo artwork is separate; retain its approved outlined source. Exact font sizes and adaptive scale values are implementation choices; respect system text size and verify layouts at large sizes. Approved typography does not require a forced redesign of existing games or approve a universal component library.
+
 ## Supporting brand system
 
-[Color tokens](../assets/brand/tokens.json) reproduce the approved Good Pixel source gradients and record the approved shared UI palette separately from remaining proposed marketing and typography tokens. [Approved portfolio identity](../assets/brand/README.md) provides the wordmark with optional slogan, light/dark variants, and compact GG mark for portfolio navigation, favicon and small placements. It is separate from the approved nine app icons. Logo colors and typography do not by themselves prescribe game UI styling; the shared UI palette above governs common navigation, menus and settings. Use native/system sans-serif UI typography by default; make game-specific font choices legible, localizable and licensed. No shared custom font or sound library has been approved. Use actual game-specific screens and assets in promotional layouts; [editable layout template](../assets/templates/README.md) is owner-approved as a reusable design, not as an individual store screenshot or authorization to publish.
+[Color tokens](../assets/brand/tokens.json) reproduce the approved Good Pixel source gradients and record the approved shared UI palette and typography separately from remaining proposed marketing tokens. [Approved portfolio identity](../assets/brand/README.md) provides the wordmark with optional slogan, light/dark variants, and compact GG mark for portfolio navigation, favicon and small placements. It is separate from the approved nine app icons. Logo colors and typography do not by themselves prescribe game UI styling; the shared UI palette above governs common navigation, menus and settings. Use the owner-approved native/system sans-serif typography standard for common interfaces; make game-specific font choices legible, localizable and licensed. No shared custom font or sound library has been approved. Use actual game-specific screens and assets in promotional layouts; [editable layout template](../assets/templates/README.md) is owner-approved as a reusable design, not as an individual store screenshot or authorization to publish.
 
 Maintain short display names: Good Pixel, Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw, Good Family. The approved slogan is exactly **Good games. No ads. No strings attached.** Use in portfolio/About and marketing where helpful, never inside app icon art. Approved app icons, portfolio identity artwork and the store screenshot layout may be used for their designated purposes without repeat design approval; other proposed artwork requires owner approval. Provenance should state the source commit, file paths and actual platform export checks.
