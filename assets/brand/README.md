@@ -10,8 +10,8 @@
 | [wordmark-short-dark.svg](wordmark-short-dark.svg) | Wordmark without slogan on dark surfaces |
 | [gg-mark.svg](gg-mark.svg) | Compact portfolio mark, favicon or small identity placement |
 
-The GG mark is not a replacement for the nine individual app icons. Preserve the proportions, accent order and artwork; use the existing SVG variants rather than re-typesetting. Keep clear space around the art; select the short version or GG mark when the slogan would be illegible. Use the dark variant only on a dark surface. These assets do not establish a universal UI font or palette.
+The GG mark is not a replacement for the nine individual app icons. Preserve the proportions, accent order and artwork; use the existing SVG variants rather than re-typesetting. Keep clear space around the art; select the short version or GG mark when the slogan would be illegible. Use the dark variant only on a dark surface. These logo assets do not establish a universal UI font or palette by themselves; the separately approved shared UI palette is in [brand standards](../../docs/BRAND.md#approved-shared-ui-palette).
 
 Production SVGs have outlined text, so consumers do not need the font installed. Editable masters are available in [source/](source/), using DejaVu Sans (bold for wordmark/monogram, regular for slogan); no font files are distributed. The previous [four-tile candidate](wordmark-candidate.svg) is archived as an unselected concept and must not be shipped as the portfolio logo.
 
-[Brand standards](../../docs/BRAND.md) · [Color tokens](tokens.json) · [Approved app icons](../icons/candidates/README.md). The [store screenshot layout](../templates/README.md) is approved; general UI styling remains proposed.
+[Brand standards](../../docs/BRAND.md) · [Color tokens](tokens.json) · [Approved app icons](../icons/candidates/README.md). The [store screenshot layout](../templates/README.md) is approved; the shared UI palette is approved; shared typography and component aesthetic remain proposed.

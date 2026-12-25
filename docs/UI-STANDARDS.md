@@ -12,7 +12,7 @@ Familiar navigation, not identical screens. Game-specific gameplay should look a
 
 ## Visual and interaction design
 - Use platform conventions, simple text hierarchy, meaningful labels, ample spacing, touch targets, visible focus and sensible adaptive layout.
-- Use approved game-specific theme and semantic colors; shared icons use the canonical Good Pixel background and gradients. Do not impose the dark icon gradient on every gameplay surface.
+- Follow the [owner-approved shared UI palette](BRAND.md#approved-shared-ui-palette) for shared navigation, menus and settings; support light/dark modes with contrast-safe variants, and use non-color cues for semantic states. Allow game-specific approved themes and gameplay colors. Shared icons use the canonical Good Pixel background and gradients. Do not impose the dark icon gradient on gameplay surfaces. Follow actual Good.Frame shared-shell contracts rather than forking shared screens.
 - Respect light/dark appearance, text scaling, reduced motion, orientation, safe areas, tablet/desktop resizing, keyboard and pointer where practical. Follow [accessibility](ACCESSIBILITY.md).
 - Provide feedback without interrupting background media; see [FEEDBACK.md](FEEDBACK.md).
 - English initial where applicable; separate localizable strings and use culture-safe formatting. Do not hardcode text in raster UI art.

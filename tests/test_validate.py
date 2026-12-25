@@ -61,6 +61,13 @@ class ReferenceTests(unittest.TestCase):
         self.assertIn('INSERT REAL APP CAPTURE', ''.join(root.itertext()))
         self.assertIn('Good games. No ads. No strings attached.', ''.join(root.itertext()))
 
+    def test_approved_shared_ui_palette(self):
+        tokens = json.loads((ROOT / 'assets/brand/tokens.json').read_text())
+        ui = tokens['sharedUI']
+        self.assertEqual(ui['status'], 'approved')
+        self.assertEqual(ui['baseColors'], {'primaryNavy': '#101344', 'purpleAccent': '#9565F5', 'lightSurface': '#F6F7FB', 'success': '#32CE87', 'caution': '#FFAE35', 'error': '#FF5778'})
+        self.assertTrue(ui['lightAndDarkModes'])
+
     def test_canonical_and_approved_assets(self):
         self.assertEqual(validate_assets(ROOT, self.data), [])
 

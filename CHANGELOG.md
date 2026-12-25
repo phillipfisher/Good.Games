@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.4.0 — 2026-12-24
+
+Phillip Fisher approved the six-color shared application palette (primary navy, purple accent, light surface, success, caution and error) for menus, settings and navigation, with accessible light/dark modes and flexible gameplay colors. Added canonical token roles and adoption guidance; derived contrast-safe variants are implementation choices, not individually approved colors. Shared typography and component aesthetic remain proposed. No app, runtime registry or release changes.
+
 ## 1.3.0 — 2026-12-24
 
 Phillip Fisher approved the shared portrait store screenshot style: navy-to-purple background, short authentic feature headline, large genuine capture, and portfolio slogan at the bottom. Recorded canonical design scope and agent adoption rules. Existing candidate-named template path is retained for compatibility and is now approved as a layout only, not a real screenshot. General-purpose UI palette and typography remain proposed. No app assets, registry, or release operations changed.

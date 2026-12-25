@@ -30,7 +30,9 @@ Also approved on December 24, 2026: the typography-first portfolio wordmark (opt
 
 Also approved on December 24, 2026: the shared store screenshot style with a signature navy-to-purple background, short truthful game-specific headline, prominent genuine game capture and portfolio slogan at the bottom. See the approved [editable marketing layout](../assets/templates/README.md).
 
-Not yet approved: general-purpose palette tokens beyond the approved icon and logo colors, universal UI typography or component library aesthetic. Concept illustrations in conversation are references only, not production assets.
+Also approved on December 24, 2026: the shared application palette for common menus, navigation and settings, with flexible game-specific gameplay colors. See [the approved UI palette](#approved-shared-ui-palette).
+
+Not yet approved: universal UI typography or component library aesthetic. Concept illustrations in conversation are references only, not production assets.
 
 ## Source provenance
 
@@ -45,8 +47,23 @@ The game repository remains the working source for Good Pixel. This repo contain
 
 All eight coordinated icons for Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw and Good Family are **owner-approved** and ready for adoption in their assigned app repositories. Use the [approved family icon preview and source directories](../assets/icons/candidates/README.md) and [portfolio registry](../catalog/games.json). The `candidates` directory name is a legacy path retained for compatibility, not an indication of approval status. Good Pixel remains the original canon. No additional icon-design approval is needed; verify platform exports and obtain separate release authorization as normal.
 
+## Approved shared UI palette
+
+Phillip Fisher approved these six base colors for shared menus, settings and navigation, with flexible game-specific gameplay styling.
+
+| Role | Color |
+|---|---|
+| Primary navy | `#101344` |
+| Purple accent | `#9565F5` |
+| Light surface | `#F6F7FB` |
+| Success | `#32CE87` |
+| Caution | `#FFAE35` |
+| Error | `#FF5778` |
+
+Support light and dark modes and use accessible contrast. These are brand/semantic base colors, not guaranteed accessible foreground/background combinations. Select or derive contrast-safe text, surface, disabled, focus and dark-mode variants as needed; document them as implementation choices, not additional owner-approved hex codes. Pair semantic colors with meaningful labels, icons or other non-color cues. Do not force the palette onto puzzles, artwork, drawing colors or game boards. Do not impose the icon gradient on gameplay. Follow the actual shared shell contract and [UI standards](UI-STANDARDS.md); adoption in existing apps is a separate implementation task.
+
 ## Supporting brand system
 
-[Color tokens](../assets/brand/tokens.json) reproduce the approved Good Pixel source gradients and mark suggested UI/application tokens as proposals. [Approved portfolio identity](../assets/brand/README.md) provides the wordmark with optional slogan, light/dark variants, and compact GG mark for portfolio navigation, favicon and small placements. It is separate from the approved nine app icons. Logo colors and typography do not prescribe game UI styling. Use native/system sans-serif UI typography by default; make game-specific font choices legible, localizable and licensed. No shared custom font or sound library has been approved. Use actual game-specific screens and assets in promotional layouts; [editable layout template](../assets/templates/README.md) is owner-approved as a reusable design, not as an individual store screenshot or authorization to publish.
+[Color tokens](../assets/brand/tokens.json) reproduce the approved Good Pixel source gradients and record the approved shared UI palette separately from remaining proposed marketing and typography tokens. [Approved portfolio identity](../assets/brand/README.md) provides the wordmark with optional slogan, light/dark variants, and compact GG mark for portfolio navigation, favicon and small placements. It is separate from the approved nine app icons. Logo colors and typography do not by themselves prescribe game UI styling; the shared UI palette above governs common navigation, menus and settings. Use native/system sans-serif UI typography by default; make game-specific font choices legible, localizable and licensed. No shared custom font or sound library has been approved. Use actual game-specific screens and assets in promotional layouts; [editable layout template](../assets/templates/README.md) is owner-approved as a reusable design, not as an individual store screenshot or authorization to publish.
 
 Maintain short display names: Good Pixel, Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw, Good Family. The approved slogan is exactly **Good games. No ads. No strings attached.** Use in portfolio/About and marketing where helpful, never inside app icon art. Approved app icons, portfolio identity artwork and the store screenshot layout may be used for their designated purposes without repeat design approval; other proposed artwork requires owner approval. Provenance should state the source commit, file paths and actual platform export checks.
