@@ -17,7 +17,7 @@ When consuming a shared asset in an app, record the source path, SHA and approva
 Repository precedence: latest explicit owner direction > portfolio invariants for shared policy > owning repo's actual feature/contracts > provisional suggestions. When unclear stop material irreversible changes and report a focused question; proceed on reversible decisions that don't undermine known requirements.
 
 ## Adoption decisions outstanding
-- Eight new icon designs and proposed wordmark/marketing styling await explicit owner adoption. Good Pixel remains canon. No app replacement.
+- Proposed portfolio wordmark, screenshot/marketing styling and non-icon UI palette/typography remain pending. All nine app icons are approved; Good Pixel remains canon. Platform builds and publishing are separate.
 - Good Draw runtime catalog addition in Good.Frame requires separate authorization.
 - Approval of detailed specifications for Sort, Match, Stack and Draw, and exact puzzle-mode design within confirmed Good Puzzles scope.
 - Production validation of shared Family/Frame and cross-engine integration in Gulp remains open.

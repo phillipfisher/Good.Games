@@ -32,7 +32,13 @@ class ReferenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             safe_path(ROOT, "assets/icons/../../docs")
 
-    def test_canonical_and_candidate_assets(self):
+    def test_all_current_icons_are_owner_approved(self):
+        approved_ids = {"good-gulp", "good-sort", "good-match", "good-stack", "good-merge", "good-puzzles", "good-draw", "good-family"}
+        statuses = {p["id"]: p["icon"]["status"] for p in self.data["products"]}
+        self.assertEqual(statuses["good-pixel"], "canonical")
+        self.assertTrue(all(statuses[pid] == "approved" for pid in approved_ids))
+
+    def test_canonical_and_approved_assets(self):
         self.assertEqual(validate_assets(ROOT, self.data), [])
 
     def test_runtime_catalog_not_companion(self):

@@ -27,7 +27,7 @@ See [roadmap and evidence](docs/ROADMAP.md) and the [portfolio registry](catalog
 ## Reference library
 
 - [Product charter](docs/PRODUCT-CHARTER.md) — non-negotiable rules and design philosophy.
-- [Brand standards](docs/BRAND.md) · [icon family](assets/icons/candidates/README.md) · [brand tokens](assets/brand/tokens.json) — Good Pixel is the approved icon canon; other icon and wordmark artwork are proposed.
+- [Brand standards](docs/BRAND.md) · [icon family](assets/icons/candidates/README.md) · [brand tokens](assets/brand/tokens.json) — all nine app icons are owner-approved; Good Pixel is the icon canon. The separate portfolio wordmark and marketing styling remain proposed.
 - [UI standards](docs/UI-STANDARDS.md) · [accessibility](docs/ACCESSIBILITY.md) · [audio and haptics](docs/FEEDBACK.md).
 - [Development](docs/DEVELOPMENT.md) · [family integration](docs/FAMILY-INTEGRATION.md) · [catalog ownership](docs/CATALOG.md).
 - [Game briefs](docs/GAME-BRIEFS.md) — links to actual game specs and clearly provisional starting points for undefined games.

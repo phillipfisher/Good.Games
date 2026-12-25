@@ -1,6 +1,6 @@
-# Good Games app icon candidates
+# Good Games approved app icons
 
-**Status:** proposed artwork for owner review. Good Pixel remains the only approved canonical icon. These eight new candidates have not been deployed to any app.
+**Status: OWNER-APPROVED.** On December 24, 2026 Phillip Fisher explicitly approved all nine app icons. Good Pixel remains the canonical reference. The eight sets below are approved for adoption in their respective app repositories; no additional icon-design approval is required. The `candidates` directory name is retained for backward compatibility only. Approval does not imply deployment, completed platform testing or permission to publish.
 
 ![Good Games family comparison](family-preview.png)
 
@@ -8,7 +8,7 @@
 
 ## Design rationale
 
-Every candidate copies the actual Good Pixel production background byte-for-byte and uses bright gradients sampled directly from its foreground. The distinct gameplay motifs maintain recognition without reusing its pixel mosaic.
+Every approved icon copies the actual Good Pixel production background byte-for-byte and uses bright gradients sampled directly from its foreground. The distinct gameplay motifs maintain recognition without reusing its pixel mosaic.
 
 | App | Motif | Assets |
 |---|---|---|

@@ -125,7 +125,7 @@ def validate_assets(root, data):
             folder = safe_path(root, icon["directory"])
             if icon["status"] == "pending": continue
             expected = canon if p["id"] == "good-pixel" else root / "assets/icons/candidates" / p["id"]
-            if icon["status"] == "candidate" and folder != expected.resolve(): errors.append(f"{p['id']}: unexpected candidate path")
+            if icon["status"] in {"canonical", "candidate", "approved"} and folder != expected.resolve(): errors.append(f"{p['id']}: unexpected icon source path")
             for name in ("appicon.svg", "appiconfg.svg"):
                 if ElementTree.parse(folder / name).getroot().tag != SVG: errors.append(f"{p['id']}: not an SVG: {name}")
             if git_blob_hash(folder / "appicon.svg") != CANON["appicon.svg"]: errors.append(f"{p['id']}: not using canonical background")

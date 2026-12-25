@@ -24,9 +24,9 @@ The production MAUI source is split into two SVG layers copied byte-for-byte fro
 
 ### Current approved and proposed boundaries
 
-Approved: exact Good Pixel production artwork as baseline; the free/ad-free family brand; shared visual language described above.
+Approved: exact Good Pixel production artwork as baseline; all eight coordinated app icons; the free/ad-free family brand; shared visual language described above. Phillip Fisher explicitly approved the entire nine-app icon set on December 24, 2026.
 
-Not yet approved: any new icon artwork for other apps, palette tokens beyond the current Good Pixel source, or a universal UI component library aesthetic. Concept illustrations in conversation are references only, not production assets.
+Not yet approved: the separate portfolio wordmark, screenshot/marketing template, palette tokens beyond the current Good Pixel source, or a universal UI component library aesthetic. Concept illustrations in conversation are references only, not production assets.
 
 ## Source provenance
 
@@ -37,12 +37,12 @@ Canonical originals from `phillipfisher/GoodPixel` at `main`, files:
 
 The game repository remains the working source for Good Pixel. This repo contains a **versioned brand reference copy**, not a replacement for that app's icon pipeline.
 
-## Proposed family icon set
+## Approved family icon set
 
-Eight coordinated **candidate** icons for the other applications are available in [the family icon preview and source directories](../assets/icons/candidates/README.md). These are awaiting owner approval; they do not supersede the Good Pixel canon or authorize deploying changes to app repositories.
+All eight coordinated icons for Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw and Good Family are **owner-approved** and ready for adoption in their assigned app repositories. Use the [approved family icon preview and source directories](../assets/icons/candidates/README.md) and [portfolio registry](../catalog/games.json). The `candidates` directory name is a legacy path retained for compatibility, not an indication of approval status. Good Pixel remains the original canon. No additional icon-design approval is needed; verify platform exports and obtain separate release authorization as normal.
 
 ## Supporting brand system
 
 [Color tokens](../assets/brand/tokens.json) reproduce the approved Good Pixel source gradients and mark suggested UI/application tokens as proposals. [Wordmark concept](../assets/brand/README.md) provides a candidate portfolio identity for future use. Use native/system sans-serif UI typography by default; make game-specific font choices legible, localizable and licensed. No shared custom font or sound library has been approved. Use actual game-specific screens and assets in promotional layouts; [editable layout template](../assets/templates/README.md) is proposed, not an approved store screenshot.
 
-Maintain short display names: Good Pixel, Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw, Good Family. The approved slogan is exactly **Good games. No ads. No strings attached.** Use in portfolio/About and marketing where helpful, never inside app icon art. Candidate artwork can be reviewed and bundled only with owner approval; provenance should state the source commit, file paths and actual platform export checks.
+Maintain short display names: Good Pixel, Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw, Good Family. The approved slogan is exactly **Good games. No ads. No strings attached.** Use in portfolio/About and marketing where helpful, never inside app icon art. Approved app icon artwork may be bundled without repeat design approval; other proposed artwork requires owner approval. Provenance should state the source commit, file paths and actual platform export checks.

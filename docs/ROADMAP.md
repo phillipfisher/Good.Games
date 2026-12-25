@@ -18,4 +18,4 @@ Supporting framework: [Good.Frame status](https://github.com/phillipfisher/Good.
 
 Evidence: actual repository root inventory, [GoodPixel listing](https://github.com/phillipfisher/GoodPixel/blob/main/appstore/listing.json), [Gulp README](https://github.com/phillipfisher/Good.Gulp/blob/main/README.md), [Merge README](https://github.com/phillipfisher/Good.Merge/blob/main/README.md), and owner-confirmed store registration. See [registry](../catalog/games.json) for titles and known metadata. Store registration can change; verify before release actions.
 
-Prioritize stable shared foundation and one game at a time. No promised sequence beyond the portfolio concepts; the owner chooses the next assignment. Unapproved icon candidates and game brief suggestions are not release approvals.
+Prioritize stable shared foundation and one game at a time. No promised sequence beyond the portfolio concepts; the owner chooses the next assignment. All nine app icons are approved for adoption; game brief suggestions and icon design approval are not release approvals.

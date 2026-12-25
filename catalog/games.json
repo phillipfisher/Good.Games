@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "brand": "Good Games",
   "slogan": "Good games. No ads. No strings attached.",
   "updated": "2026-12-24",
@@ -49,7 +49,7 @@
       "developmentStage": "proof-of-concept",
       "frameCatalog": "listed",
       "icon": {
-        "status": "candidate",
+        "status": "approved",
         "directory": "assets/icons/candidates/good-gulp"
       },
       "android": {
@@ -70,7 +70,7 @@
       "developmentStage": "scaffold",
       "frameCatalog": "listed",
       "icon": {
-        "status": "candidate",
+        "status": "approved",
         "directory": "assets/icons/candidates/good-sort"
       },
       "android": {
@@ -91,7 +91,7 @@
       "developmentStage": "scaffold",
       "frameCatalog": "listed",
       "icon": {
-        "status": "candidate",
+        "status": "approved",
         "directory": "assets/icons/candidates/good-match"
       },
       "android": {
@@ -112,7 +112,7 @@
       "developmentStage": "scaffold",
       "frameCatalog": "listed",
       "icon": {
-        "status": "candidate",
+        "status": "approved",
         "directory": "assets/icons/candidates/good-stack"
       },
       "android": {
@@ -133,7 +133,7 @@
       "developmentStage": "design",
       "frameCatalog": "listed",
       "icon": {
-        "status": "candidate",
+        "status": "approved",
         "directory": "assets/icons/candidates/good-merge"
       },
       "android": {
@@ -154,7 +154,7 @@
       "developmentStage": "scaffold",
       "frameCatalog": "listed",
       "icon": {
-        "status": "candidate",
+        "status": "approved",
         "directory": "assets/icons/candidates/good-puzzles"
       },
       "android": {
@@ -175,7 +175,7 @@
       "developmentStage": "scaffold",
       "frameCatalog": "pending",
       "icon": {
-        "status": "candidate",
+        "status": "approved",
         "directory": "assets/icons/candidates/good-draw"
       },
       "android": {
@@ -198,7 +198,7 @@
       "developmentStage": "preview",
       "frameCatalog": "not-applicable",
       "icon": {
-        "status": "candidate",
+        "status": "approved",
         "directory": "assets/icons/candidates/good-family"
       },
       "android": {
