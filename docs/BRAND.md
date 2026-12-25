@@ -34,7 +34,9 @@ Also approved on December 24, 2026: the shared application palette for common me
 
 Also approved on December 24, 2026: native system typography for shared application interfaces, with flexible game-specific lettering. See [approved typography](#approved-typography).
 
-Not yet approved: a universal component library aesthetic. Concept illustrations in conversation are references only, not production assets.
+Also approved on December 24, 2026: the [shared component style](UI-STANDARDS.md#approved-shared-component-style) for common interfaces, with softly rounded controls/cards, generous touch targets, familiar native controls, minimal decoration and actual Good.Frame interfaces where supported. Gameplay interfaces remain flexible.
+
+All portfolio identity and shared interface design decisions above are owner-approved. Concept illustrations in conversation are references only, not production assets; other product-specific designs and assets still require their applicable approval.
 
 ## Source provenance
 
@@ -68,7 +70,7 @@ Support light and dark modes and use accessible contrast. These are brand/semant
 
 Phillip Fisher approved native platform/system sans-serif fonts for common menus, settings, navigation, dialogs and controls, with game-specific fonts allowed in gameplay when appropriate. Use the platform's normal font family and text-scaling behavior. Prefer bold headings, semibold section titles and button labels, and regular body text; preserve native semantics and readable hierarchy. Use platform-native equivalent weights if an exact weight is unavailable.
 
-Game-specific typography may be playful but must be legible, localizable, licensed, and accessible. Do not bundle a shared custom UI font by default. Logo artwork is separate; retain its approved outlined source. Exact font sizes and adaptive scale values are implementation choices; respect system text size and verify layouts at large sizes. Approved typography does not require a forced redesign of existing games or approve a universal component library.
+Game-specific typography may be playful but must be legible, localizable, licensed, and accessible. Do not bundle a shared custom UI font by default. Logo artwork is separate; retain its approved outlined source. Exact font sizes and adaptive scale values are implementation choices; respect system text size and verify layouts at large sizes. Approved typography does not require a forced redesign of existing games. Use the separately approved shared component style; it does not prescribe a universal custom component library.
 
 ## Supporting brand system
 

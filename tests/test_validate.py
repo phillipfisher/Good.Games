@@ -76,6 +76,14 @@ class ReferenceTests(unittest.TestCase):
         self.assertEqual(typography['weights'], {'heading': 'bold', 'sectionTitle': 'semibold', 'body': 'regular', 'buttonLabel': 'semibold'})
         self.assertTrue(typography['respectSystemTextScaling'])
 
+    def test_approved_shared_component_style(self):
+        tokens = json.loads((ROOT / 'assets/brand/tokens.json').read_text())
+        components = tokens['sharedComponents']
+        self.assertEqual(components['status'], 'approved')
+        self.assertEqual(components['style']['buttonsAndCards'], 'softly rounded')
+        self.assertFalse(components['customComponentLibraryRequired'])
+        self.assertIn('flexible gameplay interfaces', components['scope'])
+
     def test_canonical_and_approved_assets(self):
         self.assertEqual(validate_assets(ROOT, self.data), [])
 

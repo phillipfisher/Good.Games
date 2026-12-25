@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.6.0 — 2026-12-24
+
+Phillip Fisher approved the shared component style for common interfaces: softly rounded buttons/cards, generous touch targets, familiar native controls, simple navigation, minimal shadows and decoration, and actual Good.Frame interfaces where supported. Preserved flexible gameplay interfaces and platform accessibility. Exact dimensions and component implementation remain implementation choices; no mandatory custom component library or app redesign was approved. All portfolio brand/shared UI decisions are now approved; product-specific design, integration and release decisions remain separate. No app, runtime registry or release changes.
+
 ## 1.5.0 — 2026-12-24
 
 Phillip Fisher approved native platform/system typography for common interfaces, with bold headings, semibold section titles/button labels, regular body text, system text scaling and flexible readable, licensed gameplay fonts. Recorded approval and canonical typography policy for consuming agents. Exact adaptive sizes and platform weight mappings remain implementation choices. Shared component aesthetic remains proposed. No app, runtime registry or release changes.

@@ -10,6 +10,18 @@ Familiar navigation, not identical screens. Game-specific gameplay should look a
 - Settings: group relevant options (Gameplay, Audio & Haptics, Appearance & Accessibility, Storage/Content, About). Only include supported functionality; show actual values. Good Family manages shared identities/rules; provide an appropriate CTA without making installation mandatory.
 - Confirm destructive reset/deletion; identify affected scope and player. Prefer recoverable actions and atomic saves. Never reset or delete another game or player's data as a side effect.
 
+## Approved shared component style
+
+**Owner-approved — December 24, 2026.** Phillip Fisher approved the clean, friendly style for common menus, settings, navigation, dialogs and controls. Use:
+
+- Softly rounded buttons and cards, with clear interaction states and visual grouping.
+- Large, comfortable touch targets and ample spacing; obey platform accessibility guidance and avoid inaccessible small controls.
+- Familiar native controls, meaningful labels and simple, predictable navigation; preserve keyboard focus, screen reader semantics and system accessibility preferences.
+- Minimal shadows and unnecessary decoration; use restrained surfaces and the approved shared palette and typography.
+- Consistent shared interfaces through actual Good.Frame contracts where supported; do not create conflicting profile/policy implementations or invent APIs.
+
+Gameplay interfaces remain flexible and appropriate to each game. This is an approved visual direction, not a pixel-exact mockup, a mandatory new custom component library, or authorization to redesign existing applications. Exact radii, spacing, native equivalents and adaptive layout measurements are implementation decisions that must be tested for accessibility and platform behavior.
+
 ## Visual and interaction design
 - Use platform conventions, simple text hierarchy, meaningful labels, ample spacing, touch targets, visible focus and sensible adaptive layout.
 - Use the [owner-approved native system typography](BRAND.md#approved-typography) in common navigation, menus, settings, dialogs and controls. Prefer bold headings, semibold section titles/button labels, regular body text and platform text scaling. Gameplay fonts may vary when readable, localizable, licensed and accessible; no shared custom UI font is required.
