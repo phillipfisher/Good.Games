@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "brand": "Good Games",
   "slogan": "Good games. No ads. No strings attached.",
   "updated": "2026-12-24",
@@ -8,7 +8,7 @@
     "repository": "https://github.com/phillipfisher/Good.Frame",
     "path": "catalog/games.json",
     "ownership": "Good.Frame",
-    "observedRevision": 1
+    "observedRevision": 2
   },
   "products": [
     {
@@ -173,7 +173,7 @@
       },
       "repository": "https://github.com/phillipfisher/Good.Draw",
       "developmentStage": "scaffold",
-      "frameCatalog": "pending",
+      "frameCatalog": "listed",
       "icon": {
         "status": "approved",
         "directory": "assets/icons/candidates/good-draw"

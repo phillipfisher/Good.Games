@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.7.0 — 2026-12-24
+
+Phillip Fisher authorized adding Good Draw to the Good.Frame runtime catalog. Verified revision 2 and permanent ID `good-draw` (planned) upstream; portfolio registry revision 3 now marks it listed. Good Family can consume the new catalog on successful refresh; its bundled snapshot and device verification remain separate. Restored untouched reference files that were unintentionally omitted by earlier tree updates, preserving all prior approvals, canonical icon bytes and workflow files. No game implementation, package or store release changes.
+
 ## 1.6.0 — 2026-12-24
 
 Phillip Fisher approved the shared component style for common interfaces: softly rounded buttons/cards, generous touch targets, familiar native controls, simple navigation, minimal shadows and decoration, and actual Good.Frame interfaces where supported. Preserved flexible gameplay interfaces and platform accessibility. Exact dimensions and component implementation remain implementation choices; no mandatory custom component library or app redesign was approved. All portfolio brand/shared UI decisions are now approved; product-specific design, integration and release decisions remain separate. No app, runtime registry or release changes.

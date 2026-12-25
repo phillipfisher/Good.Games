@@ -15,9 +15,9 @@ Portfolio IDs are immutable lowercase kebab-case. Names, store titles, assembly 
 
 ## Reconciliation (2026-12-24)
 
-Good.Frame runtime catalog revision 1 lists seven games (Pixel, Gulp, Sort, Match, Stack, Merge, Puzzles). **Good Draw is registered in the portfolio but missing from the runtime roster.** If it is to participate in family restrictions, Phillip must authorize a Good.Frame catalog change adding stable ID `good-draw`, updating the permanent ID ledger, bumping revision and testing Good Family refresh/bundled snapshot as appropriate. Good Family is a non-game admin companion and must not be added to the restrictable game roster.
+Good.Frame runtime catalog revision 2 lists eight games (Pixel, Gulp, Sort, Match, Stack, Merge, Puzzles, Draw). Phillip Fisher explicitly authorized adding Good Draw on December 24, 2026. Its permanent ID `good-draw` is now listed as `planned`; the upstream permanent ID ledger and roster revision were updated and verified on main. Good Family is a non-game admin companion and must not be added to the restrictable game roster.
 
-This handoff does not modify Good.Frame or Good.Family. The portfolio property `frameCatalog` records the observed status; refresh with evidence when needed. See [the upstream catalog contract](https://github.com/phillipfisher/Good.Frame/blob/main/docs/CATALOG.md).
+Good Family can discover the planned Good Draw entry on its next successful daily/manual catalog refresh. Actual app refresh and its pinned bundled snapshot/package were not changed or tested here; follow the upstream sync workflow when refreshing that snapshot. The portfolio property `frameCatalog` records the observed status, not application integration or release readiness; refresh with evidence when needed. See [the upstream catalog contract](https://github.com/phillipfisher/Good.Frame/blob/main/docs/CATALOG.md).
 
 ## Maintenance
 

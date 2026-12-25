@@ -11,7 +11,7 @@ Snapshot: 2026-12-24. This is a status inventory, **not a deadline or claim of p
 | Good Stack | Repository scaffold only | Owner-approved gameplay brief, playable slice |
 | Good Merge | Design/format specs and fixtures; pre-engine | Implement the approved contract and first real zone |
 | Good Puzzles | Repository scaffold; magic squares and jigsaw initial scope | Define puzzle rules/UX and implement both modes |
-| Good Draw | Repository scaffold; drawing concept | Define tool scope and owner-authorized runtime catalog entry |
+| Good Draw | Repository scaffold; drawing concept | Define/consume the game-specific tool scope and validate family integration; runtime catalog entry approved/listed |
 | Good Family | Shared preview implementation; TestFlight uploaded | Physical device, signing, accessibility and cross-app validation |
 
 Supporting framework: [Good.Frame status](https://github.com/phillipfisher/Good.Frame/blob/main/docs/STATUS.md) reports preview 0.1.0-preview.1, sample hosts tested, production validation open. [Good Family status](https://github.com/phillipfisher/Good.Family/blob/main/docs/STATUS.md) reports preview and TestFlight plus specific limitations.

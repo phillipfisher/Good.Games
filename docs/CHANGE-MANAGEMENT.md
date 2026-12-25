@@ -18,7 +18,7 @@ Repository precedence: latest explicit owner direction > portfolio invariants fo
 
 ## Adoption decisions outstanding
 - The shared UI palette is approved for shared menus, navigation and settings, allowing flexible gameplay styling. Native system typography is approved for common interfaces, with flexible gameplay lettering. Shared component styling is approved for common interfaces, with flexible gameplay layouts and actual Good.Frame integration where supported. No portfolio-level brand or shared UI design approval remains outstanding. The shared store screenshot style is approved; production screenshots and release validation remain separate. All nine app icons are approved; Good Pixel remains icon canon. The portfolio wordmark and compact GG companion mark are approved. Platform builds and publishing are separate.
-- Good Draw runtime catalog addition in Good.Frame requires separate authorization.
+- Good Draw's runtime catalog addition is owner-approved and implemented in Good.Frame revision 2. Good Family's next successful daily/manual refresh can discover it; bundled snapshot refresh and real device verification remain separate.
 - Approval of detailed specifications for Sort, Match, Stack and Draw, and exact puzzle-mode design within confirmed Good Puzzles scope.
 - Production validation of shared Family/Frame and cross-engine integration in Gulp remains open.
 

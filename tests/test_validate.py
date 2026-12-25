@@ -87,6 +87,11 @@ class ReferenceTests(unittest.TestCase):
     def test_canonical_and_approved_assets(self):
         self.assertEqual(validate_assets(ROOT, self.data), [])
 
+    def test_good_draw_is_listed_in_observed_runtime_catalog(self):
+        draw = next(p for p in self.data['products'] if p['id'] == 'good-draw')
+        self.assertEqual(draw['frameCatalog'], 'listed')
+        self.assertGreaterEqual(self.data['runtimeCatalog']['observedRevision'], 2)
+
     def test_runtime_catalog_not_companion(self):
         frame = {"schemaVersion": 1, "revision": self.data["runtimeCatalog"]["observedRevision"], "games": [{"id": p["id"]} for p in self.data["products"] if p["frameCatalog"] == "listed"]}
         self.assertEqual(compare_frame(self.data, frame), [])
