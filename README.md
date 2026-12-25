@@ -18,7 +18,7 @@ Read [CLAUDE.md](CLAUDE.md) first. Use [START-CLAUDE.md](START-CLAUDE.md) to beg
 | Good Match | Matching puzzles | [Good.Match](https://github.com/phillipfisher/Good.Match) |
 | Good Stack | Stacking puzzles | [Good.Stack](https://github.com/phillipfisher/Good.Stack) |
 | Good Merge | Merging puzzles | [Good.Merge](https://github.com/phillipfisher/Good.Merge) |
-| Good Puzzles | Magic squares and jigsaw puzzles initially | [Good.Puzzles](https://github.com/phillipfisher/Good.Puzzles) |
+| Good Puzzles | Sliding picture and numbered puzzles, and traditional jigsaws | [Good.Puzzles](https://github.com/phillipfisher/Good.Puzzles) |
 | Good Draw | Drawing and creative activities | [Good.Draw](https://github.com/phillipfisher/Good.Draw) |
 | Good Family | Family management companion | [Good.Family](https://github.com/phillipfisher/Good.Family) |
 

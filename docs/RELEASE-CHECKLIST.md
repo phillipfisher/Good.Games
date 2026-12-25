@@ -16,6 +16,7 @@ Use in assigned app repository. Mark Pass, Fail, Not Applicable (with reason), o
 - [ ] Offline launch/play and optional download errors; no tracking or unnecessary permissions.
 - [ ] Performance under realistic content, battery/memory behavior, no crashes through normal use.
 - [ ] Good Family integration where applicable, stable catalog ID and profile GUID; physical signed interoperability incl. migration, blocked/expired/PIN and loss/recovery behavior.
+- [ ] Prevent In-Game Deletes uses compatible real FamilyDeleteGuard before every destructive action; visible controls, one-action PIN approval, denial/cancel unchanged and session-end behavior tested (see [Family integration](FAMILY-INTEGRATION.md)).
 - [ ] App entitlements/key compatibility validated; no secrets committed.
 
 ## Store and distribution

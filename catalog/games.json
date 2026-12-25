@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "brand": "Good Games",
   "slogan": "Good games. No ads. No strings attached.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "runtimeCatalog": {
     "repository": "https://github.com/phillipfisher/Good.Frame",
     "path": "catalog/games.json",
     "ownership": "Good.Frame",
-    "observedRevision": 2
+    "observedRevision": 3
   },
   "products": [
     {
@@ -144,14 +144,14 @@
       "id": "good-puzzles",
       "name": "Good Puzzles",
       "kind": "game",
-      "description": "Magic squares and jigsaw puzzles initially",
+      "description": "Sliding picture and numbered puzzles, and traditional jigsaw puzzles",
       "ios": {
         "storeTitle": "Good Puzzles",
         "status": "registered",
         "evidence": "Owner App Store Connect registration; current live listing not verified"
       },
       "repository": "https://github.com/phillipfisher/Good.Puzzles",
-      "developmentStage": "scaffold",
+      "developmentStage": "design",
       "frameCatalog": "listed",
       "icon": {
         "status": "approved",

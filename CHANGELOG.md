@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.8.1 — 2026-12-25
+
+Owner-directed correction: Good Puzzles starts with sliding picture/number puzzles and traditional jigsaws; registry revision 4 observes Good.Frame catalog revision 3, with IDs and statuses unchanged. The Good Puzzles design/content handoff is linked. Good Family bundled catalog matches the runtime catalog; Good Family and Good.Frame advance their source package versions to 0.1.0-preview.4 with exact pins, retaining preview.3 delete protection. Documented the real guard and release checklist requirement. No game implementation, package publication, signing changes or store release. New .NET build/device evidence remains pending.
+
 ## 1.8.0 — 2026-12-24
 
 Phillip Fisher established three standard on-demand iOS actions for all Good Games applications (including Good Family): TestFlight, Screenshot Maker for iPhone and 13-inch iPad, and Apple App Store Connect Metadata Upload. Added reusable workflow definitions, pinned caller templates, app adapter contracts, screenshot/provenance gates, metadata preview/apply rules, Good.Games.Website URL conventions, and adoption/validation guidance. App repositories remain independent; actual adapter adoption and device/Apple validation occur in assigned app repos. No binary upload, store mutation, app submission or package release initiated; no registry revision change.

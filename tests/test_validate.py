@@ -92,6 +92,13 @@ class ReferenceTests(unittest.TestCase):
         self.assertEqual(draw['frameCatalog'], 'listed')
         self.assertGreaterEqual(self.data['runtimeCatalog']['observedRevision'], 2)
 
+    def test_good_puzzles_initial_modes(self):
+        puzzles = next(p for p in self.data["products"] if p["id"] == "good-puzzles")
+        self.assertIn("Sliding picture and numbered puzzles", puzzles["description"])
+        self.assertIn("jigsaw", puzzles["description"])
+        self.assertEqual(puzzles["frameCatalog"], "listed")
+        self.assertGreaterEqual(self.data["runtimeCatalog"]["observedRevision"], 3)
+
     def test_runtime_catalog_not_companion(self):
         frame = {"schemaVersion": 1, "revision": self.data["runtimeCatalog"]["observedRevision"], "games": [{"id": p["id"]} for p in self.data["products"] if p["frameCatalog"] == "listed"]}
         self.assertEqual(compare_frame(self.data, frame), [])

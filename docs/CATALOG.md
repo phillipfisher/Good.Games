@@ -13,11 +13,11 @@ Do **not** download this portfolio registry into app runtime, overwrite Good.Fra
 
 Portfolio IDs are immutable lowercase kebab-case. Names, store titles, assembly names, app IDs, bundle/package IDs and SKUs are separate. Keep `catalog/permanent-ids.txt` as a permanent portfolio ID record, not a replacement for Good.Frame's ID ledger. Retain IDs on retirement; never recycle. Only claim store metadata when verified; a registered record is not a public store link.
 
-## Reconciliation (2026-12-24)
+## Reconciliation (2026-12-25)
 
-Good.Frame runtime catalog revision 2 lists eight games (Pixel, Gulp, Sort, Match, Stack, Merge, Puzzles, Draw). Phillip Fisher explicitly authorized adding Good Draw on December 24, 2026. Its permanent ID `good-draw` is now listed as `planned`; the upstream permanent ID ledger and roster revision were updated and verified on main. Good Family is a non-game admin companion and must not be added to the restrictable game roster.
+Good.Frame runtime catalog revision 3 lists eight games (Pixel, Gulp, Sort, Match, Stack, Merge, Puzzles, Draw). Revision 2 added planned Good Draw on December 24, 2026; revision 3 corrects Good Puzzles to sliding picture/number puzzles and traditional jigsaws at owner direction. IDs and statuses are unchanged, including planned `good-puzzles`. Good Family remains a non-game companion.
 
-Good Family can discover the planned Good Draw entry on its next successful daily/manual catalog refresh. The owner also approved updating Good Family's bundled snapshot: it now matches Good.Frame revision 2 at `1a6a0873def78717cfc76f21e3212a231c54664e`, and the sync script and schema checks passed. Good Family and Good.Frame source packages are version 0.1.0-preview.2, with an exact dependency/source pin; packages have not been published and app/device refresh has not been re-tested. The portfolio property `frameCatalog` records the observed status, not application integration or release readiness; refresh with evidence when needed. See [the upstream catalog contract](https://github.com/phillipfisher/Good.Frame/blob/main/docs/CATALOG.md).
+Good Family's bundled snapshot matches Good.Frame revision 3 at `26d85e4a6d8268f494adee5cffb8c75a09cb9afc`; the sync script, schema and exact snapshot checks passed. Good Family and Good.Frame source packages are now 0.1.0-preview.4, with an exact dependency/source pin; the preview.3 delete protection implementation is retained. New package builds and app/device refresh are unverified. Existing installed apps can receive the corrected catalog on successful daily/manual refresh. The portfolio property `frameCatalog` records the observed status, not implementation or release readiness. See [the upstream catalog contract](https://github.com/phillipfisher/Good.Frame/blob/main/docs/CATALOG.md).
 
 ## Maintenance
 

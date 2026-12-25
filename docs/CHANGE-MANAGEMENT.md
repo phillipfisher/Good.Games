@@ -18,8 +18,8 @@ Repository precedence: latest explicit owner direction > portfolio invariants fo
 
 ## Adoption decisions outstanding
 - The shared UI palette is approved for shared menus, navigation and settings, allowing flexible gameplay styling. Native system typography is approved for common interfaces, with flexible gameplay lettering. Shared component styling is approved for common interfaces, with flexible gameplay layouts and actual Good.Frame integration where supported. No portfolio-level brand or shared UI design approval remains outstanding. The shared store screenshot style is approved; production screenshots and release validation remain separate. All nine app icons are approved; Good Pixel remains icon canon. The portfolio wordmark and compact GG companion mark are approved. Platform builds and publishing are separate.
-- Good Draw's runtime catalog addition is owner-approved and implemented in Good.Frame revision 2. Good Family's source snapshot is also synchronized at revision 2, so new builds include it offline; existing builds can discover it on a successful daily/manual refresh. Real device/build verification remains separate.
-- Approval of detailed specifications for Sort, Match, Stack and Draw, and exact puzzle-mode design within confirmed Good Puzzles scope.
+- Good Draw's runtime catalog addition is owner-approved and implemented in Good.Frame revision 2. Good Family's source snapshot is synchronized at revision 3, including the owner-corrected Good Puzzles description, so new builds include it offline; existing builds can discover it on a successful daily/manual refresh. Real device/build verification remains separate.
+- Approval of detailed specifications for Sort, Match, Stack and Draw. Good Puzzles modes and signature mechanics are confirmed; the game-specific handoff records delegated design defaults and implementation/release gates.
 - Production validation of shared Family/Frame and cross-engine integration in Gulp remains open.
 
 These are not missing reference documentation; they are intentional product decisions or external validations. Consumers shouldn't guess them into existence.
