@@ -15,7 +15,7 @@ This repository is a **stable portfolio reference**, maintained at Phillip Fishe
 ## Authority and change requests
 
 - Owner's current explicit instructions govern; Good.Games owns portfolio invariants, Good.Frame owns the framework/runtime roster, Good.Family owns profile/time/access mechanics, each game owns its detailed game design.
-- All nine current app icons are explicitly owner-approved; use the registry's designated icon sources without requesting repeat icon approval. The legacy `assets/icons/candidates/` directory is retained for path compatibility. Do not infer approval of other proposed designs or suggested briefs. Ask before shipping other unapproved art or making an irreversible product decision. Use reasonable reversible defaults and document them.
+- All nine current app icons are explicitly owner-approved; use the registry's designated icon sources without requesting repeat icon approval. The legacy `assets/icons/candidates/` directory is retained for path compatibility. The portfolio wordmark and compact GG mark are owner-approved for portfolio identity; use their recorded assets in assets/brand/README.md. Do not infer approval of other proposed designs or suggested briefs. Ask before shipping other unapproved art or making an irreversible product decision. Use reasonable reversible defaults and document them.
 - If standards conflict or information is absent, cite the exact document and the proposed resolution in your report to Phillip. Do not edit Good.Games, Good.Frame, or Good.Family without explicit assignment. Don't invent an API, a bundle ID, signing secret or store URL.
 - If explicitly assigned Good.Games maintenance, follow [AGENTS.md](AGENTS.md): direct commits to main; no PRs by default.
 

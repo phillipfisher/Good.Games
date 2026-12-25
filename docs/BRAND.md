@@ -26,7 +26,9 @@ The production MAUI source is split into two SVG layers copied byte-for-byte fro
 
 Approved: exact Good Pixel production artwork as baseline; all eight coordinated app icons; the free/ad-free family brand; shared visual language described above. Phillip Fisher explicitly approved the entire nine-app icon set on December 24, 2026.
 
-Not yet approved: the separate portfolio wordmark, screenshot/marketing template, palette tokens beyond the current Good Pixel source, or a universal UI component library aesthetic. Concept illustrations in conversation are references only, not production assets.
+Also approved on December 24, 2026: the typography-first portfolio wordmark (option D) with six rainbow accents and the compact uppercase GG companion mark (option 2). Use the canonical files below rather than recreating the artwork.
+
+Not yet approved: screenshot/marketing template, general-purpose palette tokens beyond the approved icon and logo colors, universal UI typography or component library aesthetic. Concept illustrations in conversation are references only, not production assets.
 
 ## Source provenance
 
@@ -43,6 +45,6 @@ All eight coordinated icons for Good Gulp, Good Sort, Good Match, Good Stack, Go
 
 ## Supporting brand system
 
-[Color tokens](../assets/brand/tokens.json) reproduce the approved Good Pixel source gradients and mark suggested UI/application tokens as proposals. [Wordmark concept](../assets/brand/README.md) provides a candidate portfolio identity for future use. Use native/system sans-serif UI typography by default; make game-specific font choices legible, localizable and licensed. No shared custom font or sound library has been approved. Use actual game-specific screens and assets in promotional layouts; [editable layout template](../assets/templates/README.md) is proposed, not an approved store screenshot.
+[Color tokens](../assets/brand/tokens.json) reproduce the approved Good Pixel source gradients and mark suggested UI/application tokens as proposals. [Approved portfolio identity](../assets/brand/README.md) provides the wordmark with optional slogan, light/dark variants, and compact GG mark for portfolio navigation, favicon and small placements. It is separate from the approved nine app icons. Logo colors and typography do not prescribe game UI styling. Use native/system sans-serif UI typography by default; make game-specific font choices legible, localizable and licensed. No shared custom font or sound library has been approved. Use actual game-specific screens and assets in promotional layouts; [editable layout template](../assets/templates/README.md) is proposed, not an approved store screenshot.
 
-Maintain short display names: Good Pixel, Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw, Good Family. The approved slogan is exactly **Good games. No ads. No strings attached.** Use in portfolio/About and marketing where helpful, never inside app icon art. Approved app icon artwork may be bundled without repeat design approval; other proposed artwork requires owner approval. Provenance should state the source commit, file paths and actual platform export checks.
+Maintain short display names: Good Pixel, Good Gulp, Good Sort, Good Match, Good Stack, Good Merge, Good Puzzles, Good Draw, Good Family. The approved slogan is exactly **Good games. No ads. No strings attached.** Use in portfolio/About and marketing where helpful, never inside app icon art. Approved app icon and portfolio identity artwork may be used for their designated purposes without repeat design approval; other proposed artwork requires owner approval. Provenance should state the source commit, file paths and actual platform export checks.

@@ -38,6 +38,19 @@ class ReferenceTests(unittest.TestCase):
         self.assertEqual(statuses["good-pixel"], "canonical")
         self.assertTrue(all(statuses[pid] == "approved" for pid in approved_ids))
 
+    def test_approved_portfolio_identity(self):
+        from xml.etree import ElementTree as ET
+        ns = '{http://www.w3.org/2000/svg}'
+        folder = ROOT / 'assets/brand'
+        tokens = json.loads((folder / 'tokens.json').read_text())
+        self.assertEqual(tokens['portfolioLogo']['status'], 'approved')
+        for filename in ('wordmark.svg', 'wordmark-dark.svg', 'wordmark-short.svg', 'wordmark-short-dark.svg', 'gg-mark.svg'):
+            art = ET.parse(folder / filename).getroot()
+            self.assertEqual(art.tag, ns + 'svg')
+            self.assertFalse(list(art.iter(ns + 'text')), filename)
+            self.assertTrue(list(art.iter(ns + 'path')), filename)
+            self.assertTrue(list(ET.parse(folder / 'source' / filename).getroot().iter(ns + 'text')), filename)
+
     def test_canonical_and_approved_assets(self):
         self.assertEqual(validate_assets(ROOT, self.data), [])
 

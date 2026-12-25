@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.2.0 — 2026-12-24
+
+Phillip Fisher selected the clean typography-first portfolio wordmark (D) and the compact uppercase GG companion mark (option 2). Added approved outlined SVG artwork with editable sources and appropriate light/dark and short variants; recorded the approval and scoped usage across agent instructions and brand tokens. The previous four-tile concept is archived as unselected. No app icon, registry revision, runtime contract, or app repository changed. Marketing screenshot layout and general UI styling remain proposed.
+
 ## 1.1.0 — 2026-12-24
 
 Phillip Fisher explicitly approved all nine app icons, including the eight previously proposed designs. Good Pixel remains the canonical reference and its source is unchanged. Registry revision 2 records the approval; existing icon paths are retained for compatibility. Agents may adopt these approved assets in their assigned app without another icon-design approval. Platform build and store validation, and authorization for publication, are still separate. Wordmark, marketing template and non-icon styling proposals remain pending.
