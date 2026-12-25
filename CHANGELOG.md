@@ -1,5 +1,9 @@
 # Reference changelog
 
+## 1.8.0 — 2026-12-24
+
+Phillip Fisher established three standard on-demand iOS actions for all Good Games applications (including Good Family): TestFlight, Screenshot Maker for iPhone and 13-inch iPad, and Apple App Store Connect Metadata Upload. Added reusable workflow definitions, pinned caller templates, app adapter contracts, screenshot/provenance gates, metadata preview/apply rules, Good.Games.Website URL conventions, and adoption/validation guidance. App repositories remain independent; actual adapter adoption and device/Apple validation occur in assigned app repos. No binary upload, store mutation, app submission or package release initiated; no registry revision change.
+
 ## 1.7.1 — 2026-12-24
 
 Phillip Fisher approved refreshing Good Family's offline catalog. Verified the repository's sync script and --check against Good.Frame revision 2 including planned Good Draw; Good.Family and Good.Frame source versions now reserve 0.1.0-preview.2 with exact dependency/source pins. Existing package versions remain immutable. No package or app release initiated; .NET/device verification remains pending. Updated reference evidence without changing portfolio registry revision 3.

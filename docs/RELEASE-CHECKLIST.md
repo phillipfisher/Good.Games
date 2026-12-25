@@ -19,6 +19,9 @@ Use in assigned app repository. Mark Pass, Fail, Not Applicable (with reason), o
 - [ ] App entitlements/key compatibility validated; no secrets committed.
 
 ## Store and distribution
+- [ ] Three standard on-demand Apple actions installed and pinned; app-specific adapter tests and actual execution results recorded ([workflow standard](APPLE-WORKFLOWS.md)).
+- [ ] Screenshot Maker captures both iPhone and 13-inch iPad for supported devices; actual current UI and final exports manually reviewed; store media verified after optional upload.
+- [ ] Metadata preview and confirmed apply/readback on exact editable version; Good.Games.Website URLs verified; no rebuild or review submission triggered by listing update.
 - [ ] Current official store metadata, privacy/age/permissions, URLs, asset dimensions and declarations verified.
 - [ ] Release/test channel clearly distinguished; no broad rollout implied by test build.
 - [ ] Owner authorization for publish/submit and signing changes documented.

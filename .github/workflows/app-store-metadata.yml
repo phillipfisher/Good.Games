@@ -1,0 +1,64 @@
+name: Reusable Apple App Store Connect Metadata
+
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: Exact App Store marketing version to prepare
+        required: true
+        type: string
+      apply_changes:
+        description: Apply editable listing changes; false is read-only preview
+        default: false
+        type: boolean
+      upload_screenshots:
+        description: Also upload the previously reviewed screenshot set from appstore/assets
+        default: false
+        type: boolean
+    secrets:
+      APP_STORE_CONNECT_ISSUER_ID:
+        required: true
+      APP_STORE_CONNECT_KEY_ID:
+        required: true
+      APP_STORE_CONNECT_PRIVATE_KEY:
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: good-games-app-store-metadata-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  metadata:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Validate metadata and requested operation
+        shell: bash
+        env:
+          APP_STORE_VERSION: ${{ inputs.version }}
+          APPLY_CHANGES: ${{ inputs.apply_changes }}
+          UPLOAD_SCREENSHOTS: ${{ inputs.upload_screenshots }}
+        run: |
+          set -euo pipefail
+          if [[ "$UPLOAD_SCREENSHOTS" == "true" && "$APPLY_CHANGES" != "true" ]]; then
+            echo "::error::Uploading screenshots requires explicit apply confirmation."
+            exit 1
+          fi
+          bash .github/scripts/good-games/app-store-metadata-validate.sh
+      - name: Preview or prepare editable listing
+        shell: bash
+        env:
+          APP_STORE_VERSION: ${{ inputs.version }}
+          APPLY_CHANGES: ${{ inputs.apply_changes }}
+          UPLOAD_SCREENSHOTS: ${{ inputs.upload_screenshots }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.APP_STORE_CONNECT_PRIVATE_KEY }}
+        run: bash .github/scripts/good-games/app-store-metadata-sync.sh

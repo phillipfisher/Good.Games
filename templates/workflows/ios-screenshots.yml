@@ -1,0 +1,12 @@
+# Replace GOOD_GAMES_COMMIT_SHA with the full verified reference commit.
+# Adapt runner label to this app's validated simulator infrastructure.
+name: Screenshot Maker
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  screenshots:
+    uses: phillipfisher/Good.Games/.github/workflows/ios-screenshots.yml@GOOD_GAMES_COMMIT_SHA
+    with:
+      runner: xcode-27

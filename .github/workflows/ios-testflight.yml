@@ -1,0 +1,100 @@
+name: Reusable iOS TestFlight
+
+on:
+  workflow_call:
+    inputs:
+      runner:
+        description: Mac runner with the app's verified Xcode/SDK
+        required: true
+        type: string
+      test_runner:
+        description: Runner for release source tests
+        default: ubuntu-latest
+        type: string
+      confirm_upload:
+        description: Explicit authorization to upload to TestFlight only
+        default: false
+        type: boolean
+    secrets:
+      APPLE_CERTIFICATE_BASE64:
+        required: true
+      APPLE_CERTIFICATE_PASSWORD:
+        required: true
+      APPLE_PROVISIONING_PROFILE_BASE64:
+        required: true
+      APP_STORE_CONNECT_ISSUER_ID:
+        required: true
+      APP_STORE_CONNECT_KEY_ID:
+        required: true
+      APP_STORE_CONNECT_PRIVATE_KEY:
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: good-games-ios-testflight-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    if: github.ref == 'refs/heads/main' && inputs.confirm_upload
+    runs-on: ${{ inputs.test_runner }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Test release source
+        shell: bash
+        run: bash .github/scripts/good-games/ios-testflight-tests.sh
+
+  upload:
+    needs: tests
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        id: checkout
+        with:
+          persist-credentials: false
+      - name: Verify required adapters
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f .github/scripts/good-games/ios-testflight-upload.sh
+          test -f .github/scripts/good-games/ios-testflight-cleanup.sh
+      - name: Build, verify, and upload signed app to TestFlight
+        shell: bash
+        env:
+          APPLE_CERTIFICATE_BASE64: ${{ secrets.APPLE_CERTIFICATE_BASE64 }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_PROVISIONING_PROFILE_BASE64: ${{ secrets.APPLE_PROVISIONING_PROFILE_BASE64 }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.APP_STORE_CONNECT_PRIVATE_KEY }}
+        run: bash .github/scripts/good-games/ios-testflight-upload.sh
+      - name: Verify delivery outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f artifacts/ios/delivery.json
+          shopt -s nullglob
+          ipas=(artifacts/ios/*.ipa)
+          [[ ${#ipas[@]} -eq 1 ]] && test -s "${ipas[0]}"
+      - name: Preserve verified IPA and delivery report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ios-testflight-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            artifacts/ios/*.ipa
+            artifacts/ios/delivery.json
+          if-no-files-found: error
+          retention-days: 14
+      - name: Clean temporary signing material
+        if: always() && steps.checkout.outcome == 'success'
+        shell: bash
+        run: |
+          if test -f .github/scripts/good-games/ios-testflight-cleanup.sh; then
+            bash .github/scripts/good-games/ios-testflight-cleanup.sh
+          fi

@@ -32,7 +32,7 @@ See [roadmap and evidence](docs/ROADMAP.md) and the [portfolio registry](catalog
 - [Development](docs/DEVELOPMENT.md) · [family integration](docs/FAMILY-INTEGRATION.md) · [catalog ownership](docs/CATALOG.md).
 - [Game briefs](docs/GAME-BRIEFS.md) — links to actual game specs and clearly provisional starting points for undefined games.
 - [Content and asset standards](docs/CONTENT-STANDARDS.md) · [privacy and offline behavior](docs/PRIVACY.md).
-- [Publishing](docs/PUBLISHING.md) · [release checklist](docs/RELEASE-CHECKLIST.md).
+- [Publishing](docs/PUBLISHING.md) · [standard Apple workflows](docs/APPLE-WORKFLOWS.md) · [release checklist](docs/RELEASE-CHECKLIST.md).
 - [Change management](docs/CHANGE-MANAGEMENT.md) · [changelog](CHANGELOG.md) · [templates](templates/README.md).
 
 ## Validate

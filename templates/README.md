@@ -8,3 +8,5 @@ Copy only what is relevant into the target game repo, adapt to real contracts an
 - [Store listing](STORE-LISTING.md) — fact-checked store copy
 - [Asset provenance](ASSET-PROVENANCE.md) — rights and source records
 - [Release report](RELEASE-REPORT.md) — test evidence and readiness
+
+- [iOS workflow callers](workflows/README.md) — pinned TestFlight, Screenshot Maker, App Store Connect Metadata Upload; see [standard and adapter contracts](../docs/APPLE-WORKFLOWS.md).

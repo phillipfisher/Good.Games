@@ -9,8 +9,9 @@ This repository is a **stable portfolio reference**, maintained at Phillip Fishe
 3. Read [PRODUCT-CHARTER.md](docs/PRODUCT-CHARTER.md), [DEVELOPMENT.md](docs/DEVELOPMENT.md), [UI-STANDARDS.md](docs/UI-STANDARDS.md), [BRAND.md](docs/BRAND.md), [PRIVACY.md](docs/PRIVACY.md) and the relevant game brief. Check [ROADMAP.md](docs/ROADMAP.md) and [catalog/games.json](catalog/games.json) for identity/status.
 4. For participating games, read the **current** actual Good.Frame and Good.Family contracts referenced in [FAMILY-INTEGRATION.md](docs/FAMILY-INTEGRATION.md); verify APIs and package versions against implementation. Respect [CATALOG.md](docs/CATALOG.md).
 5. For new apps prefer C#/.NET MAUI with SkiaSharp as appropriate; Good Gulp already uses Godot .NET. Never rewrite a working engine just for uniformity.
-6. Produce a practical implementation plan, tests and working changes only in the assigned app. Respect existing progress/save compatibility. Do not make release operations, signing changes, package publication, or app registration without approval. Follow that repo's workflow.
-7. Before reporting done, run relevant automated tests, validate actual layouts and platform builds where available, and report exact gaps. Use [RELEASE-CHECKLIST.md](docs/RELEASE-CHECKLIST.md) for any release-ready claim.
+6. For iOS release setup, adopt the [three standard on-demand Apple workflows](docs/APPLE-WORKFLOWS.md) using the [caller templates](templates/workflows/README.md) and app-owned adapters. Generate real iPhone and 13-inch iPad screenshots, keep metadata independent of binary uploads, and leave final App Review submission/release to Phillip. Do not remove existing actions until replacements are validated.
+7. Produce a practical implementation plan, tests and working changes only in the assigned app. Respect existing progress/save compatibility. Do not make release operations, signing changes, package publication, or app registration without approval. Follow that repo's workflow.
+8. Before reporting done, run relevant automated tests, validate actual layouts and platform builds where available, and report exact gaps. Use [RELEASE-CHECKLIST.md](docs/RELEASE-CHECKLIST.md) for any release-ready claim.
 
 ## Authority and change requests
 

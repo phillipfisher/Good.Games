@@ -1,0 +1,48 @@
+name: Reusable App Store Screenshot Maker
+
+on:
+  workflow_call:
+    inputs:
+      runner:
+        description: Mac runner with the app's verified Xcode and simulators
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    name: Capture ${{ matrix.device }}
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [iphone, ipad-13]
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Build and capture real app on clean simulator
+        shell: bash
+        env:
+          CAPTURE_DEVICE: ${{ matrix.device }}
+          CAPTURE_DIR: ${{ github.workspace }}/artifacts/screenshots/${{ matrix.device }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$CAPTURE_DIR"
+          bash .github/scripts/good-games/ios-screenshots.sh
+          test -s "$CAPTURE_DIR/capture.json"
+          shopt -s nullglob
+          raw=("$CAPTURE_DIR"/raw/*.png)
+          exports=("$CAPTURE_DIR"/store/*.png)
+          [[ ${#raw[@]} -ge 1 && ${#exports[@]} -ge 1 && ${#exports[@]} -le 10 ]]
+      - name: Preserve captures, exports and report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: app-store-screenshots-${{ matrix.device }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/screenshots/${{ matrix.device }}/
+          if-no-files-found: error
+          retention-days: 14
